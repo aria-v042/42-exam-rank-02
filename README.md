@@ -3,17 +3,6 @@
 **Compile:** `cc -Wall -Wextra -Werror <name.c> -o name` 
 **Test:** `./name [arguments...]`
 
-### Index
-
-- [Level 0](#Level-0)
-    - [aff_a](#aff_a), [aff_first_param](#aff_first_param), [aff_last_param](#aff_last_param), [aff_z](#aff_z), [first_word](#first_word), [fizzbuzz](#fizzbuzz), [ft_putstr](#ft_putstr), [ft_strcpy](#ft_strcpy), [ft_strlen](#ft_strlen), [ft_swap](#ft_swap), [maff_alpha](#maff_alpha), [maff_revalpha](#maff_revalpha), [repeat_alpha](#repeat_alpha), [rev_print](#rev_print), [rot_13](#rot_13), [rotone](#rotone), [search_and_replace](#search_and_replace), [ulstr](#ulstr) 
-- [Level 1](#Level1)
-    - [alpha_mirror](#alpha_mirror), [camel_to_snake](#camel_to_snake), [do_op](#do_op), [ft_atoi](#ft_atoi), [ft_strchr](#ft_strchr), [ft_strcmp](#ft_strcmp), [ft_strcspn](#ft_strcspn), [ft_strdup](#ft_strdup), [ft_strpbrk](#ft_strpbrk), [ft_strrev](#ft_strrev), [ft_strspn](#ft_strspn), [inter](#inter), [is_power_of_2](#is_power_of_2), [last_word](#last_word), [max](#max), [print_bits](#print_bits), [reverse_bits](#reverse_bits), [snake_to_camel](#snake_to_camel), [swap_bits](#swap_bits), [union](#union), [wdmatch](#wdmatch) 
-- [Level 2](#Level2)
-    - [add_prime_sum](#add_prime_sum), [epur_str](#epur_str), [expand_str](#expand_str), [ft_atoi_base](#ft_atoi_base), [ft_list_size](#ft_list_size), [ft_range](#ft_range), [ft_rrange](#ft_rrange), [hidenp](#hidenp), [lcm](#lcm), [paramsum](#paramsum), [pgcd](#pgcd), [print_hex](#print_hex), [rstr_capitalizer](#rstr_capitalizer), [str_capitalizer](#str_capitalizer), [tab_mult](#tab_mult) 
-- [Level 3](#Level3)
-    - [flood_fill](#flood_fill), [fprime](#fprime), [ft_itoa](#ft_itoa), [ft_list_foreach](#ft_list_foreach), [ft_list_remove_if](#ft_list_remove_if), [ft_split](#ft_split), [rev_wstr](#rev_wstr), [rostring](#rostring), [sort_int_tab](#sort_int_tab), [sort_list](#sort_list) 
-
 ---
 ## Level 0
 
@@ -436,8 +425,6 @@ X
 ---
 ### repeat_alpha
 
-#todo
-
 **Expected files:** repeat_alpha.c | **Allowed functions:** write
 
 Write a program called repeat_alpha that takes a string and display it repeating each alphabetical character as many times as its alphabetical index, followed by a newline.
@@ -631,11 +618,25 @@ X
 ---
 ### alpha_mirror
 
-#todo
+**Expected files:** alpha_mirror.c | **Allowed functions:** write
 
-**Expected files:** X.c | **Allowed functions:** X
+Write a program called alpha_mirror that takes a string and displays this string after replacing each alphabetical character by the opposite alphabetical character, followed by a newline.
 
-X
+'a' becomes 'z', 'Z' becomes 'A'
+'d' becomes 'w', 'M' becomes 'N'
+
+Case is not changed.
+If the number of arguments is not 1, display only a newline.
+
+Examples:
+```
+$>./alpha_mirror "abc"
+zyx
+$>./alpha_mirror "My horse is Amazing." | cat -e
+Nb slihv rh Znzarmt.$
+$>./alpha_mirror | cat -e
+$
+```
 
 #### Proposed solution
 
@@ -650,11 +651,23 @@ X
 ---
 ### camel_to_snake
 
-#todo
+**Expected files:** camel_to_snake.c | **Allowed functions:** malloc, free, realloc, write
 
-**Expected files:** X.c | **Allowed functions:** X
+Write a program that takes a single string in lowerCamelCase format and converts it into a string in snake_case format.
 
-X
+A lowerCamelCase string is a string where each word begins with a capital letter except for the first one.
+
+A snake_case string is a string where each word is in lower case, separated by an underscore "_".
+
+Examples:
+```
+$>./camel_to_snake "hereIsACamelCaseWord"
+here_is_a_camel_case_word
+$>./camel_to_snake "helloWorld" | cat -e
+hello_world$
+$>./camel_to_snake | cat -e
+$
+```
 
 #### Proposed solution
 
@@ -669,11 +682,25 @@ X
 ---
 ### do_op
 
-#todo
+**Expected files:** do_op.c | **Allowed functions:** atoi, printf, write
 
-**Expected files:** X.c | **Allowed functions:** X
+Write a program that takes three strings:
+\- The first and the third one are representations of base-10 signed integers that fit in an int.
+\- The second one is an arithmetic operator chosen from: + - * / %
 
-X
+The program must display the result of the requested arithmetic operation, followed by a newline. If the number of parameters is not 3, the program just displays a newline.
+
+Examples:
+```
+$> ./do_op "123" "*" 456 | cat -e
+56088$
+$> ./do_op "9828" "/" 234 | cat -e
+42$
+$> ./do_op "1" "+" "-43" | cat -e
+-42$
+$> ./do_op | cat -e
+$
+```
 
 #### Proposed solution
 
@@ -688,11 +715,16 @@ X
 ---
 ### ft_atoi
 
-#todo
+**Expected files:** ft_atoi.c | **Allowed functions:** none
 
-**Expected files:** X.c | **Allowed functions:** X
+Write a function that converts the string argument str to an integer (type int) and returns it.
 
-X
+It works much like the standard atoi(const char \*str) function, see the man.
+
+Your function must be declared as follows:
+```
+int ft_atoi(const char *str);
+```
 
 #### Proposed solution
 
@@ -707,11 +739,14 @@ X
 ---
 ### ft_strchr
 
-#todo
+**Expected files:** ft_strchr.c | **Allowed functions:** none
 
-**Expected files:** X.c | **Allowed functions:** X
+Reproduce the behavior of the function strchr (man strchr).
 
-X
+The function must be declared as follows:
+```
+char    *ft_strchr(const char *s, int c);
+```
 
 #### Proposed solution
 
@@ -726,11 +761,14 @@ X
 ---
 ### ft_strcmp
 
-#todo
+**Expected files:** ft_strcmp.c | **Allowed functions:** none
 
-**Expected files:** X.c | **Allowed functions:** X
+Reproduce the behavior of the function strcmp (man strcmp).
 
-X
+Your function must be declared as follows:
+```
+int ft_strcmp(char *s1, char *s2);
+```
 
 #### Proposed solution
 
@@ -745,11 +783,14 @@ X
 ---
 ### ft_strcspn
 
-#todo
+**Expected files:** ft_strcspn.c | **Allowed functions:** none
 
-**Expected files:** X.c | **Allowed functions:** X
+Reproduce exactly the behavior of the function strcspn (man strcspn).
 
-X
+The function should be prototyped as follows:
+```
+size_t  ft_strcspn(const char *s, const char *reject);
+```
 
 #### Proposed solution
 
@@ -764,11 +805,14 @@ X
 ---
 ### ft_strdup
 
-#todo
+**Expected files:** ft_strdup.c | **Allowed functions:** malloc
 
-**Expected files:** X.c | **Allowed functions:** X
+Reproduce the behavior of the function strdup (man strdup).
 
-X
+Your function must be declared as follows:
+```
+char    *ft_strdup(char *src);
+```
 
 #### Proposed solution
 
@@ -783,11 +827,14 @@ X
 ---
 ### ft_strpbrk
 
-#todo
+**Expected files:** ft_strpbrk.c | **Allowed functions:** none
 
-**Expected files:** X.c | **Allowed functions:** X
+Reproduce the behavior of the function strpbrk (man strpbrk).
 
-X
+The function must be declared as follows:
+```
+char    *ft_strpbrk(const char *s1, const char *s2);
+```
 
 #### Proposed solution
 
@@ -802,11 +849,16 @@ X
 ---
 ### ft_strrev
 
-#todo
+**Expected files:** ft_strrev.c | **Allowed functions:** none
 
-**Expected files:** X.c | **Allowed functions:** X
+Write a function that reverses (in-place) a string.
 
-X
+It must return its parameter.
+
+Your function must be declared as follows:
+```
+char    *ft_strrev(char *str);
+```
 
 #### Proposed solution
 
@@ -821,11 +873,14 @@ X
 ---
 ### ft_strspn
 
-#todo
+**Expected files:** ft_strspn.c | **Allowed functions:** none
 
-**Expected files:** X.c | **Allowed functions:** X
+Reproduce the behavior of the function strspn (man strspn).
 
-X
+The function must be declared as follows:
+```
+size_t  ft_strspn(const char *s, const char *accept);
+```
 
 #### Proposed solution
 
@@ -840,11 +895,24 @@ X
 ---
 ### inter
 
-#todo
+**Expected files:** inter.c | **Allowed functions:** write
 
-**Expected files:** X.c | **Allowed functions:** X
+Write a program that takes two strings and displays, without doubles, the characters that appear in both strings, in the order they appear in the first one.
 
-X
+The display will be followed by a \n.
+If the number of arguments is not 2, the program displays \n.
+
+Examples:
+```
+$>./inter "padinton" "paqefwtdjetyiytjneytjoeyjnejeyj" | cat -e
+padinto$
+$>./inter ddf6vewg64f gtwthgdwthdwfteewhrtag6h4ffdhsd | cat -e
+df6ewg4$
+$>./inter "rien" "cette phrase ne cache rien" | cat -e
+rien$
+$>./inter | cat -e
+$
+```
 
 #### Proposed solution
 
@@ -859,11 +927,16 @@ X
 ---
 ### is_power_of_2
 
-#todo
+**Expected files:** is_power_of_2.c | **Allowed functions:** none
 
-**Expected files:** X.c | **Allowed functions:** X
+Write a function that determines if a given number is a power of 2.
 
-X
+This function returns 1 if the given number is a power of 2, otherwise it returns 0.
+
+Your function must be declared as follows:
+```
+int is_power_of_2(unsigned int n);
+```
 
 #### Proposed solution
 
@@ -878,11 +951,27 @@ X
 ---
 ### last_word
 
-#todo
+**Expected files:** last_word.c | **Allowed functions:** write
 
-**Expected files:** X.c | **Allowed functions:** X
+Write a program that takes a string and displays its last word followed by a \n.
 
-X
+A word is a section of string delimited by spaces/tabs or by the start/end of the string.
+
+If the number of parameters is not 1, or there are no words, display a newline.
+
+Example:
+```
+$> ./last_word "FOR PONY" | cat -e
+PONY$
+$> ./last_word "this ... is sparta, then again, maybe not" | cat -e
+not$
+$> ./last_word " " | cat -e
+$
+$> ./last_word "a" "b" | cat -e
+$
+$> ./last_word " lorem,ipsum " | cat -e
+lorem,ipsum$
+```
 
 #### Proposed solution
 
@@ -897,11 +986,17 @@ X
 ---
 ### max
 
-#todo
+**Expected files:** max.c | **Allowed functions:** none
 
-**Expected files:** X.c | **Allowed functions:** X
+Write the following function:
+```
+int max(int* tab, unsigned int len);
+```
 
-X
+The first parameter is an array of int, the second is the number of elements in the array.
+
+The function returns the largest number found in the array.
+If the array is empty, the function returns 0.
 
 #### Proposed solution
 
@@ -916,11 +1011,16 @@ X
 ---
 ### print_bits
 
-#todo
+**Expected files:** print_bits.c | **Allowed functions:** write
 
-**Expected files:** X.c | **Allowed functions:** X
+Write a function that takes a byte, and prints it in binary WITHOUT A NEWLINE AT THE END.
 
-X
+Your function must be declared as follows:
+```
+void    print_bits(unsigned char octet);
+```
+
+Example, if you pass 2 to print_bits, it will print "00000010"
 
 #### Proposed solution
 
@@ -935,11 +1035,24 @@ X
 ---
 ### reverse_bits
 
-#todo
+**Expected files:** reverse_bits.c | **Allowed functions:** none
 
-**Expected files:** X.c | **Allowed functions:** X
+Write a function that takes a byte, reverses it, bit by bit (like the example) and returns the result.
 
-X
+Your function must be declared as follows:
+```
+unsigned char   reverse_bits(unsigned char octet);
+```
+
+Example:
+```
+   1 byte
+_____________
+  0010 0110
+     ||
+     \/
+  0110 0100
+```
 
 #### Proposed solution
 
@@ -954,11 +1067,23 @@ X
 ---
 ### snake_to_camel
 
-#todo
+**Expected files:** snake_to_camel.c | **Allowed functions:** malloc, free, realloc, write
 
-**Expected files:** X.c | **Allowed functions:** X
+Write a program that takes a single string in snake_case format and converts it into a string in lowerCamelCase format.
 
-X
+A snake_case string is a string where each word is in lower case, separated by an underscore "_".
+
+A lowerCamelCase string is a string where each word begins with a capital letter except for the first one.
+
+Examples:
+```
+$>./snake_to_camel "here_is_a_snake_case_word"
+hereIsASnakeCaseWord
+$>./snake_to_camel "hello_world" | cat -e
+helloWorld$
+$>./snake_to_camel | cat -e
+$
+```
 
 #### Proposed solution
 
@@ -973,11 +1098,24 @@ X
 ---
 ### swap_bits
 
-#todo
+**Expected files:** swap_bits.c | **Allowed functions:** none
 
-**Expected files:** X.c | **Allowed functions:** X
+Write a function that takes a byte, swaps its halves (like the example) and returns the result.
 
-X
+Your function must be declared as follows:
+```
+unsigned char   swap_bits(unsigned char octet);
+```
+
+Example:
+```
+  1 byte
+_____________
+ 0100 | 0001
+     \ /
+     / \
+ 0001 | 0100
+```
 
 #### Proposed solution
 
@@ -992,11 +1130,24 @@ X
 ---
 ### union
 
-#todo
+**Expected files:** union.c | **Allowed functions:** write
 
-**Expected files:** X.c | **Allowed functions:** X
+Write a program that takes two strings and displays, without doubles, the characters that appear in either one of the strings.
 
-X
+The display will be in the order characters appear in the command line, and will be followed by a \n.
+If the number of arguments is not 2, the program displays \n.
+
+Example:
+```
+$>./union zpadinton "paqefwtdjetyiytjneytjoeyjnejeyj" | cat -e
+zpadintoqefwjy$
+$>./union ddf6vewg64f gtwthgdwthdwfteewhrtag6h4ffdhsd | cat -e
+df6vewg4thras$
+$>./union "rien" "cette phrase ne cache rien" | cat -e
+rienct phas$
+$>./union | cat -e
+$
+```
 
 #### Proposed solution
 
@@ -1011,11 +1162,24 @@ X
 ---
 ### wdmatch
 
-#todo
+**Expected files:** wdmatch.c | **Allowed functions:** write
 
-**Expected files:** X.c | **Allowed functions:** X
+Write a program that takes two strings and checks whether it's possible to write the first string with characters from the second string, while respecting the order in which these characters appear in the second string.
 
-X
+If it's possible, the program displays the string, followed by a \n, otherwise it simply displays a \n.
+If the number of arguments is not 2, the program displays a \n.
+
+Examples:
+```
+$>./wdmatch "faya" "fgvvfdxcacpolhyghbreda" | cat -e
+faya$
+$>./wdmatch "faya" "fgvvfdxcacpolhyghbred" | cat -e
+$
+$>./wdmatch "quarante deux" "qfqfsudf arzgsayns tsregfdgs sjytdekuoixq " | cat -e
+quarante deux$
+$>./wdmatch "error" rrerrrfiiljdfxjyuifrrvcoojh | cat -e
+$
+```
 
 #### Proposed solution
 
@@ -1033,11 +1197,21 @@ X
 ---
 ### add_prime_sum
 
-#todo
+**Expected files:** add_prime_sum.c | **Allowed functions:** write, exit
 
-**Expected files:** X.c | **Allowed functions:** X
+Write a program that takes a positive integer as argument and displays the sum of all prime numbers inferior or equal to it followed by a newline.
 
-X
+If the number of arguments is not 1, or the argument is not a positive number, just display 0 followed by a newline.
+
+Examples:
+```
+$>./add_prime_sum 5
+10
+$>./add_prime_sum 7 | cat -e
+17$
+$>./add_prime_sum | cat -e
+0$
+```
 
 #### Proposed solution
 
@@ -1052,11 +1226,25 @@ X
 ---
 ### epur_str
 
-#todo
+**Expected files:** epur_str.c | **Allowed functions:** write
 
-**Expected files:** X.c | **Allowed functions:** X
+Write a program that takes a string, and displays this string with exactly one space between words, with no spaces or tabs either at the beginning or the end, followed by a \n.
 
-X
+A "word" is defined as a part of a string delimited either by spaces/tabs, or by the start/end of the string.
+
+If the number of arguments is not 1, or if there are no words to display, the program displays \n.
+
+Example:
+```
+$> ./epur_str "See? It's easy to print the same thing" | cat -e
+See? It's easy to print the same thing$
+$> ./epur_str " this        time it      will     be    more complex  . " | cat -e
+this time it will be more complex .$
+$> ./epur_str "No S* Sherlock..." "nAw S* ShErLaWQ..." | cat -e
+$
+$> ./epur_str "" | cat -e
+$
+```
 
 #### Proposed solution
 
@@ -1071,11 +1259,25 @@ X
 ---
 ### expand_str
 
-#todo
+**Expected files:** expand_str.c | **Allowed functions:** write
 
-**Expected files:** X.c | **Allowed functions:** X
+Write a program that takes a string and displays it with exactly three spaces between each word, with no spaces or tabs either at the beginning or the end, followed by a newline.
 
-X
+A word is a section of string delimited either by spaces/tabs, or by the start/end of the string.
+
+If the number of parameters is not 1, or if there are no words, simply display a newline.
+
+Examples:
+```
+$> ./expand_str "See? It's easy to print the same thing" | cat -e
+See?   It's   easy   to   print   the   same   thing$
+$> ./expand_str " this        time it      will     be    more complex  " | cat -e
+this   time   it   will   be   more   complex$
+$> ./expand_str "No S* Sherlock..." "nAw S* ShErLaWQ..." | cat -e
+$
+$> ./expand_str "" | cat -e
+$
+```
 
 #### Proposed solution
 
@@ -1090,11 +1292,21 @@ X
 ---
 ### ft_atoi_base
 
-#todo
+**Expected files:** ft_atoi_base.c | **Allowed functions:** none
 
-**Expected files:** X.c | **Allowed functions:** X
+Write a function that converts the string argument str (base N <= 16) to an integer (base 10) and returns it.
 
-X
+The characters recognized in the input are: 0123456789abcdef
+Those are, of course, to be trimmed according to the requested base.
+
+Uppercase letters must also be recognized: "12fdb3" is the same as "12FDB3".
+
+Minus signs ('-') are interpreted only if they are the first character of the string.
+
+Your function must be declared as follows:
+```
+int ft_atoi_base(const char *str, int str_base);
+```
 
 #### Proposed solution
 
@@ -1109,11 +1321,26 @@ X
 ---
 ### ft_list_size
 
-#todo
+```
+Expected files   : ft_list_size.c
+Allowed functions:
+--------------------------------------------------------------------------------
 
-**Expected files:** X.c | **Allowed functions:** X
+Write a function that returns the number of elements in the linked list that's
+passed to it.
 
-X
+It must be declared as follows:
+
+int ft_list_size(t_list *begin_list);
+
+You must use the following structure in your program ft_list_size.c:
+
+typedef struct  s_list
+{
+    struct s_list *next;
+    void *data;
+}   t_list;
+```
 
 #### Proposed solution
 
@@ -1128,11 +1355,27 @@ X
 ---
 ### ft_range
 
-#todo
+**Expected files:** ft_range.c | **Allowed functions:** malloc
 
-**Expected files:** X.c | **Allowed functions:** X
+```
+Expected files   : ft_range.c
+Allowed functions: malloc
+--------------------------------------------------------------------------------
 
-X
+Write the following function:
+
+int *ft_range(int start, int end);
+
+It must allocate (with malloc()) an array of integers, fill it with consecutive
+values that begin at start and end at end (Including start and end !), then
+return a pointer to the first value of the array.
+
+Examples:
+- With (1, 3) you will return an array containing 1, 2 and 3.
+- With (-1, 2) you will return an array containing -1, 0, 1 and 2.
+- With (0, 0) you will return an array containing 0.
+- With (0, -3) you will return an array containing 0, -1, -2 and -3..
+```
 
 #### Proposed solution
 
@@ -1147,11 +1390,25 @@ X
 ---
 ### ft_rrange
 
-#todo
+```
+Expected files   : ft_rrange.c
+Allowed functions: malloc
+--------------------------------------------------------------------------------
 
-**Expected files:** X.c | **Allowed functions:** X
+Write the following function:
 
-X
+int *ft_rrange(int start, int end);
+
+It must allocate (with malloc()) an array of integers, fill it with consecutive
+values that begin at end and end at start (Including start and end !), then
+return a pointer to the first value of the array.
+
+Examples:
+- With (1, 3) you will return an array containing 3, 2 and 1.
+- With (-1, 2) you will return an array containing 2, 1, 0 and -1.
+- With (0, 0) you will return an array containing 0.
+- With (0, -3) you will return an array containing -3, -2, -1 and 0.
+```
 
 #### Proposed solution
 
@@ -1166,11 +1423,31 @@ X
 ---
 ### hidenp
 
-#todo
+```
+Expected files   : hidenp.c
+Allowed functions: write
+--------------------------------------------------------------------------------
 
-**Expected files:** X.c | **Allowed functions:** X
+Write a program named hidenp that takes two strings and displays 1
+followed by a newline if the first string is hidden in the second one,
+otherwise displays 0 followed by a newline.
 
-X
+Let s1 and s2 be strings. We say that s1 is hidden in s2 if it's possible to
+find each character from s1 in s2, in the same order as they appear in s1.
+Also, the empty string is hidden in any string.
+
+If the number of parameters is not 2, the program displays a newline.
+
+Examples:
+$>./hidenp "fgex.;" "tyf34gdgf;'ektufjhgdgex.;.;rtjynur6" | cat -e
+1$
+$>./hidenp "abc" "2altrb53c.sse" | cat -e
+1$
+$>./hidenp "abc" "btarc" | cat -e
+0$
+$>./hidenp | cat -e
+$
+```
 
 #### Proposed solution
 
@@ -1185,11 +1462,23 @@ X
 ---
 ### lcm
 
-#todo
+```
+Expected files   : lcm.c
+Allowed functions:
+--------------------------------------------------------------------------------
 
-**Expected files:** X.c | **Allowed functions:** X
+Write a function who takes two unsigned int as parameters and returns the
+computed LCM of those parameters.
 
-X
+LCM (Lowest Common Multiple) of two non-zero integers is the smallest positive
+integer divisible by both integers.
+
+If at least one integer is null, LCM is equal to 0.
+
+Your function must be prototyped as follows:
+
+unsigned int    lcm(unsigned int a, unsigned int b);
+```
 
 #### Proposed solution
 
@@ -1204,11 +1493,24 @@ X
 ---
 ### paramsum
 
-#todo
+```
+Expected files   : parasum.c
+Allowed functions: write
+--------------------------------------------------------------------------------
 
-**Expected files:** X.c | **Allowed functions:** X
+Write a program that displays the number of arguments passed to it, followed
+by a newline.
 
-X
+If there are no arguments, just display a 0 followed by a newline.
+
+Example:
+$>./paramsum 1 2 3 5 7 24
+6
+$>./paramsum 6 12 24 | cat -e
+3$
+$>./paramsum | cat -e
+0$
+```
 
 #### Proposed solution
 
@@ -1223,11 +1525,30 @@ X
 ---
 ### pgcd
 
-#todo
+```
+Expected files   : pgcd.c
+Allowed functions: printf, atoi, malloc, free
+--------------------------------------------------------------------------------
 
-**Expected files:** X.c | **Allowed functions:** X
+Write a program that takes two strings representing two strictly positive
+integers that fit in an int.
 
-X
+Display their highest common denominator followed by a newline.
+
+If the number of parameters is not 2, display a newline.
+
+Examples:
+$> ./pgcd 42 10 | cat -e
+2$
+$> ./pgcd 42 12 | cat -e
+6$
+$> ./pgcd 14 77 | cat -e
+7$
+$> ./pgcd 17 3 | cat -e
+1$
+$> ./pgcd | cat -e
+$
+```
 
 #### Proposed solution
 
@@ -1242,11 +1563,26 @@ X
 ---
 ### print_hex
 
-#todo
+```
+Expected files   : print_hex.c
+Allowed functions: write
+--------------------------------------------------------------------------------
 
-**Expected files:** X.c | **Allowed functions:** X
+Write a program that takes a positive (or zero) number expressed in base 10,
+and displays it in base 16 (lowercase letters) followed by a newline.
 
-X
+If the number of parameters is not 1, the program displays a newline.
+
+Examples:
+$> ./print_hex "10" | cat -e
+a$
+$> ./print_hex "255" | cat -e
+ff$
+$> ./print_hex "5156454" | cat -e
+4eae66$
+$> ./print_hex | cat -e
+$
+```
 
 #### Proposed solution
 
@@ -1261,11 +1597,30 @@ X
 ---
 ### rstr_capitalizer
 
-#todo
+```
+Expected files   : rstr_capitalizer.c
+Allowed functions: write
+--------------------------------------------------------------------------------
 
-**Expected files:** X.c | **Allowed functions:** X
+Write a program that takes one or more strings and, for each argument, puts
+the last character that is a letter of each word in uppercase and the rest
+in lowercase, then displays the result followed by a \n.
 
-X
+A word is a section of string delimited by spaces/tabs or the start/end of
+the string.
+
+If there are no parameters, display \n.
+
+Examples:
+$> ./rstr_capitalizer | cat -e
+$
+$> ./rstr_capitalizer "a FiRSt LiTTlE TESt" | cat -e
+A firsT littlE tesT$
+$> ./rstr_capitalizer "SecONd teST A LITtle BiT   Moar comPLEX" "   But... This iS not THAT COMPLEX" "     Okay, this is the last 1239809147801 but not    the least    t" | cat -e
+seconD tesT A littlE biT   moaR compleX$
+   but... thiS iS noT thaT compleX$
+     okay, thiS iS thE lasT 1239809147801 buT noT    thE leasT    T$
+```
 
 #### Proposed solution
 
@@ -1280,11 +1635,31 @@ X
 ---
 ### str_capitalizer
 
-#todo
+```
+Expected files   : str_capitalizer.c
+Allowed functions: write
+--------------------------------------------------------------------------------
 
-**Expected files:** X.c | **Allowed functions:** X
+Write a program that takes one or several strings and, for each argument,
+capitalizes the first character of each word (if it's a letter), puts the
+rest in lowercase, and displays the result on the standard output, followed
+by a \n.
 
-X
+A "word" is defined as a part of a string delimited either by spaces/tabs, or
+by the start/end of the string.
+
+If there are no arguments, the program must display \n.
+
+Example:
+$> ./str_capitalizer | cat -e
+$
+$> ./str_capitalizer "a FiRSt LiTTlE TESt" | cat -e
+A First Little Test$
+$> ./str_capitalizer "__SecONd teST A LITtle BiT   Moar comPLEX" "   But... This iS not THAT COMPLEX" "     Okay, this is the last 1239809147801 but not    the least    t" | cat -e
+__second Test A Little Bit   Moar Complex$
+   But... This Is Not That Complex$
+     Okay, This Is The Last 1239809147801 But Not    The Least    T$
+```
 
 #### Proposed solution
 
@@ -1299,11 +1674,42 @@ X
 ---
 ### tab_mult
 
-#todo
+```
+Expected files   : tab_mult.c
+Allowed functions: write
+--------------------------------------------------------------------------------
 
-**Expected files:** X.c | **Allowed functions:** X
+Write a program that displays a number's multiplication table.
 
-X
+The parameter will always be a strictly positive number that fits in an int,
+and said number times 9 will also fit in an int.
+
+If there are no parameters, the program displays \n.
+
+Examples:
+$>./tab_mult 9
+1 x 9 = 9
+2 x 9 = 18
+3 x 9 = 27
+4 x 9 = 36
+5 x 9 = 45
+6 x 9 = 54
+7 x 9 = 63
+8 x 9 = 72
+9 x 9 = 81
+$>./tab_mult 19
+1 x 19 = 19
+2 x 19 = 38
+3 x 19 = 57
+4 x 19 = 76
+5 x 19 = 95
+6 x 19 = 114
+7 x 19 = 133
+8 x 19 = 152
+9 x 19 = 171
+$>./tab_mult | cat -e
+$
+```
 
 #### Proposed solution
 
@@ -1322,10 +1728,48 @@ X
 ### flood_fill
 
 #todo
+```
+Expected files   : flood_fill.c
+Allowed functions:
+--------------------------------------------------------------------------------
 
-**Expected files:** X.c | **Allowed functions:** X
+Write a function that takes a char** as a 2-dimensional array of char, a
+t_point as the dimensions of this array and a t_point as the starting point.
 
-X
+Starting from the given 'begin' t_point, this function fills an entire zone
+by replacing characters inside with the character 'F'. A zone is a group of
+the same character delimited horizontally and vertically by other characters
+or the array boundary.
+
+The flood_fill function won't fill diagonally.
+
+The flood_fill function will be prototyped like this:
+void    flood_fill(char **tab, t_point size, t_point begin);
+
+The t_point structure is prototyped like this:
+typedef struct  s_point
+{
+    int x;
+    int y;
+}   t_point;
+
+Example:
+t_point size = {8, 5};
+char *zone[] = {
+    "11111111",
+    "10001001",
+    "10010001",
+    "10110001",
+    "11100001",
+};
+t_point begin = {7, 4};
+// After flood_fill:
+FFFFFFFF
+F000F00F
+F00F000F
+F0FF000F
+FFF0000F
+```
 
 #### Proposed solution
 
@@ -1341,10 +1785,12 @@ X
 ### fprime
 
 #todo
+```
+Expected files   :
+Allowed functions:
+--------------------------------------------------------------------------------
 
-**Expected files:** X.c | **Allowed functions:** X
-
-X
+```
 
 #### Proposed solution
 
@@ -1360,10 +1806,12 @@ X
 ### ft_itoa
 
 #todo
+```
+Expected files   :
+Allowed functions:
+--------------------------------------------------------------------------------
 
-**Expected files:** X.c | **Allowed functions:** X
-
-X
+```
 
 #### Proposed solution
 
@@ -1379,10 +1827,12 @@ X
 ### ft_list_foreach
 
 #todo
+```
+Expected files   :
+Allowed functions:
+--------------------------------------------------------------------------------
 
-**Expected files:** X.c | **Allowed functions:** X
-
-X
+```
 
 #### Proposed solution
 
@@ -1398,10 +1848,12 @@ X
 ### ft_list_remove_if
 
 #todo
+```
+Expected files   :
+Allowed functions:
+--------------------------------------------------------------------------------
 
-**Expected files:** X.c | **Allowed functions:** X
-
-X
+```
 
 #### Proposed solution
 
@@ -1417,10 +1869,12 @@ X
 ### ft_split
 
 #todo
+```
+Expected files   :
+Allowed functions:
+--------------------------------------------------------------------------------
 
-**Expected files:** X.c | **Allowed functions:** X
-
-X
+```
 
 #### Proposed solution
 
@@ -1436,10 +1890,12 @@ X
 ### rev_wstr
 
 #todo
+```
+Expected files   :
+Allowed functions:
+--------------------------------------------------------------------------------
 
-**Expected files:** X.c | **Allowed functions:** X
-
-X
+```
 
 #### Proposed solution
 
@@ -1455,10 +1911,12 @@ X
 ### rostring
 
 #todo
+```
+Expected files   :
+Allowed functions:
+--------------------------------------------------------------------------------
 
-**Expected files:** X.c | **Allowed functions:** X
-
-X
+```
 
 #### Proposed solution
 
@@ -1474,10 +1932,12 @@ X
 ### sort_int_tab
 
 #todo
+```
+Expected files   :
+Allowed functions:
+--------------------------------------------------------------------------------
 
-**Expected files:** X.c | **Allowed functions:** X
-
-X
+```
 
 #### Proposed solution
 
@@ -1493,10 +1953,12 @@ X
 ### sort_list
 
 #todo
+```
+Expected files   :
+Allowed functions:
+--------------------------------------------------------------------------------
 
-**Expected files:** X.c | **Allowed functions:** X
-
-X
+```
 
 #### Proposed solution
 
