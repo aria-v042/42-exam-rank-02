@@ -1,0 +1,49 @@
+
+Bitwise operators in C operate directly on the binary representation of
+integer values, performing operations bit by bit instead of on whole numbers
+
+
+a & b --> AND operator: compares each bit at the same position of "a" and "b"
+                        --> result is "1" if both bits are "1"
+                        --> result is "0" if either bit is "0"
+Ex: a = 7 = 00000111
+    b = 4 = 00000100
+    a & b = 00000100 = 4
+
+------------------------
+
+a | b --> OR operator: compares each bit at the same position of "a" and "b"
+                       --> if either bit is "1", result is "1"
+                       --> if both bits are "0", result is "0"
+Ex: a = 7 = 00000111
+    b = 4 = 00000100
+    a | b = 00000111 = 7
+
+------------------------
+
+a ^ b --> XOR operator: compares each bit at the same position of "a" and "b"
+                        --> result is "1" if the corresponding
+                            bits of "a" and "b" are different
+Ex: a = 7 = 00000111
+    b = 4 = 00000100
+    a ^ b = 00000011 = 3
+
+------------------------
+
+a << n --> left shift operator: shifts the bits of an integer to the left "n" times
+
+Ex: a =  5 =   101
+    a << 2 = 10100 = 20 --> the bit in each position of "a" was shifted 2
+                <<          positions to the left
+
+------------------------
+
+a >> n --> right shift operator: shifts the bits of an integer to the right "n" times
+
+Ex 1: a = 255 = 11111111
+      a >> 2  = 00111111 = 63 --> the bit in each position of "a" was shifted 2
+                >>                positions to the right
+
+Ex 2: b =  5 = 101
+      b >> 1 = 010 = 2
+	           >
