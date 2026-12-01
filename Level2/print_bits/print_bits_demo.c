@@ -8,7 +8,8 @@ void	print_bits(unsigned char octet) // An octet is 8 bits = 1 byte = 1 char
 	i = 7; // Start at the leftmost position of the octet
 	while (i >= 0)
 	{
-		c = '0' + ((octet >> i) & 1);
+		// Shift current bit to the right (octet >> i)
+		c = '0' + ((octet >> i) & 1); // "& 1" to get only the rightmost bit
 		write(1, &c, 1); 
 		i--; // Decrease position: move to next bit to write
 	}
