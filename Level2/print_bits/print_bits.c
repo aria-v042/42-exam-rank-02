@@ -8,7 +8,7 @@ void	print_bits(unsigned char octet)
 	i = 7;
 	while (i >= 0)
 	{
-		c = '0' + (octet >> i & 1);
+		c = '0' + ((octet >> i) & 1);
 		write(1, &c, 1); 
 		i--;
 	}
