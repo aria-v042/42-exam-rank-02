@@ -42,14 +42,14 @@ Level 2
 - [ ] snake_to_camel
 - [ ] swap_bits
 - [x] union
-- [ ] wdmatch #todo sub
+- [x] wdmatch
 
 Level 3
 
-- [ ] add_prime_sum
+- [x] add_prime_sum
 - [ ] epur_str
 - [ ] expand_str
-- [ ] ft_atoi_base
+- [x] ft_atoi_base
 - [ ] ft_list_size
 - [ ] ft_range
 - [ ] ft_rrange
