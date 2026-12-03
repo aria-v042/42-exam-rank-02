@@ -36,7 +36,7 @@ Level 2
 - [ ] inter
 - [ ] is_power_of_2
 - [ ] last_word
-- [ ] max
+- [x] max
 - [ ] print_bits
 - [ ] reverse_bits #todo sub
 - [ ] snake_to_camel
