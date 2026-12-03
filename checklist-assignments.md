@@ -25,7 +25,7 @@ Level 2
 - [ ] alpha_mirror
 - [ ] camel_to_snake
 - [ ] do_op
-- [ ] ft_atoi
+- [x] ft_atoi
 - [ ] ft_strchr #todo sub
 - [ ] ft_strcmp
 - [ ] ft_strcspn
@@ -57,7 +57,7 @@ Level 3
 - [ ] lcm
 - [ ] paramsum
 - [ ] pgcd
-- [ ] print_hex
+- [x] print_hex
 - [ ] rstr_capitalizer
 - [ ] str_capitalizer
 - [ ] tab_mult
