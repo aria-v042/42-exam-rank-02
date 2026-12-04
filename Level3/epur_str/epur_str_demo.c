@@ -1,3 +1,11 @@
+/*
+ * epur_str
+ *
+ * > Iterate the string
+ * >> Skip white spaces
+ * >> If we're past the first word, write a " " as separator
+ * >> Write each word character by character
+ */
 #include <unistd.h>
 int main(int ac, char **av)
 {
