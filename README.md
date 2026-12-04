@@ -262,14 +262,7 @@ fizz
 ```
 
 #### Proposed solution
-
 #todo
-
-1. X
-
-```
-X
-```
 
 ---
 ### ft_putstr
@@ -287,14 +280,7 @@ void    ft_putstr(char *str);
 ```
 
 #### Proposed solution
-
 #todo
-
-1. X
-
-```
-X
-```
 
 ---
 ### ft_strcpy
@@ -310,26 +296,8 @@ char    *ft_strcpy(char *s1, char *s2);
 ```
 
 #### Proposed solution
-
 #todo
 
-1. X
-
-```
-char	*ft_strcpy(char	*dest, char	*src)
-{
-	int	index;
-
-	index = 0;
-	while (src[index] != '\0')
-	{
-		dest[index] = src[index];
-		index++;
-	}
-	dest[index] = '\0';
-	return (dest);
-}
-```
 ---
 ### ft_strlen
 
@@ -344,14 +312,7 @@ int ft_strlen(char *str);
 ```
 
 #### Proposed solution
-
 #todo
-
-1. X
-
-```
-X
-```
 
 ---
 ### ft_swap
@@ -367,14 +328,7 @@ void    ft_swap(int *a, int *b);
 ```
 
 #### Proposed solution
-
 #todo
-
-1. X
-
-```
-X
-```
 
 ---
 ### maff_alpha
@@ -390,14 +344,7 @@ aBcDeFgHiJkLmNoPqRsTuVwXyZ$
 ```
 
 #### Proposed solution
-
 #todo
-
-1. X
-
-```
-X
-```
 
 ---
 ### maff_revalpha
@@ -413,14 +360,7 @@ zYxWvUtSrQpOnMlKjIhGfEdCbA$
 ```
 
 #### Proposed solution
-
 #todo
-
-1. X
-
-```
-X
-```
 
 ---
 ### repeat_alpha
@@ -446,14 +386,7 @@ $
 ```
 
 #### Proposed solution
-
 #todo
-
-1. X
-
-```
-X
-```
 
 ---
 ### rev_print
@@ -475,14 +408,7 @@ $
 ```
 
 #### Proposed solution
-
 #todo
-
-1. X
-
-```
-X
-```
 
 ---
 ### rot_13
@@ -506,14 +432,7 @@ NxwuM mYXVWm , 23l $
 ```
 
 #### Proposed solution
-
 #todo
-
-1. X
-
-```
-X
-```
 
 ---
 ### rotone
@@ -537,14 +456,7 @@ BlkiA aMLJKa , 23z $
 ```
 
 #### Proposed solution
-
 #todo
-
-1. X
-
-```
-X
-```
 
 ---
 ### search_and_replace
@@ -572,14 +484,7 @@ ZaZ eT David aiME le METal.$
 ```
 
 #### Proposed solution
-
 #todo
-
-1. X
-
-```
-X
-```
 
 ---
 ### ulstr
@@ -603,15 +508,7 @@ $
 ```
 
 #### Proposed solution
-
 #todo
-
-1. X
-
-```
-X
-```
-
 
 ---
 ## Level 1
@@ -639,14 +536,7 @@ $
 ```
 
 #### Proposed solution
-
 #todo
-
-1. X
-
-```
-X
-```
 
 ---
 ### camel_to_snake
@@ -670,14 +560,7 @@ $
 ```
 
 #### Proposed solution
-
 #todo
-
-1. X
-
-```
-X
-```
 
 ---
 ### do_op
@@ -703,14 +586,7 @@ $
 ```
 
 #### Proposed solution
-
 #todo
-
-1. X
-
-```
-X
-```
 
 ---
 ### ft_atoi
@@ -727,14 +603,7 @@ int ft_atoi(const char *str);
 ```
 
 #### Proposed solution
-
 #todo
-
-1. X
-
-```
-X
-```
 
 ---
 ### ft_strchr
@@ -749,14 +618,7 @@ char    *ft_strchr(const char *s, int c);
 ```
 
 #### Proposed solution
-
 #todo
-
-1. X
-
-```
-X
-```
 
 ---
 ### ft_strcmp
@@ -771,14 +633,7 @@ int ft_strcmp(char *s1, char *s2);
 ```
 
 #### Proposed solution
-
 #todo
-
-1. X
-
-```
-X
-```
 
 ---
 ### ft_strcspn
@@ -793,14 +648,7 @@ size_t  ft_strcspn(const char *s, const char *reject);
 ```
 
 #### Proposed solution
-
 #todo
-
-1. X
-
-```
-X
-```
 
 ---
 ### ft_strdup
@@ -815,14 +663,7 @@ char    *ft_strdup(char *src);
 ```
 
 #### Proposed solution
-
 #todo
-
-1. X
-
-```
-X
-```
 
 ---
 ### ft_strpbrk
@@ -837,14 +678,7 @@ char    *ft_strpbrk(const char *s1, const char *s2);
 ```
 
 #### Proposed solution
-
 #todo
-
-1. X
-
-```
-X
-```
 
 ---
 ### ft_strrev
@@ -861,14 +695,7 @@ char    *ft_strrev(char *str);
 ```
 
 #### Proposed solution
-
 #todo
-
-1. X
-
-```
-X
-```
 
 ---
 ### ft_strspn
@@ -883,14 +710,7 @@ size_t  ft_strspn(const char *s, const char *accept);
 ```
 
 #### Proposed solution
-
 #todo
-
-1. X
-
-```
-X
-```
 
 ---
 ### inter
@@ -915,14 +735,7 @@ $
 ```
 
 #### Proposed solution
-
 #todo
-
-1. X
-
-```
-X
-```
 
 ---
 ### is_power_of_2
@@ -939,14 +752,7 @@ int is_power_of_2(unsigned int n);
 ```
 
 #### Proposed solution
-
 #todo
-
-1. X
-
-```
-X
-```
 
 ---
 ### last_word
@@ -974,14 +780,7 @@ lorem,ipsum$
 ```
 
 #### Proposed solution
-
 #todo
-
-1. X
-
-```
-X
-```
 
 ---
 ### max
@@ -999,14 +798,7 @@ The function returns the largest number found in the array.
 If the array is empty, the function returns 0.
 
 #### Proposed solution
-
 #todo
-
-1. X
-
-```
-X
-```
 
 ---
 ### print_bits
@@ -1023,14 +815,7 @@ void    print_bits(unsigned char octet);
 Example, if you pass 2 to print_bits, it will print "00000010"
 
 #### Proposed solution
-
 #todo
-
-1. X
-
-```
-X
-```
 
 ---
 ### reverse_bits
@@ -1055,14 +840,7 @@ _____________
 ```
 
 #### Proposed solution
-
 #todo
-
-1. X
-
-```
-X
-```
 
 ---
 ### snake_to_camel
@@ -1086,14 +864,7 @@ $
 ```
 
 #### Proposed solution
-
 #todo
-
-1. X
-
-```
-X
-```
 
 ---
 ### swap_bits
@@ -1118,14 +889,7 @@ _____________
 ```
 
 #### Proposed solution
-
 #todo
-
-1. X
-
-```
-X
-```
 
 ---
 ### union
@@ -1150,14 +914,7 @@ $
 ```
 
 #### Proposed solution
-
 #todo
-
-1. X
-
-```
-X
-```
 
 ---
 ### wdmatch
@@ -1182,15 +939,7 @@ $
 ```
 
 #### Proposed solution
-
 #todo
-
-1. X
-
-```
-X
-```
-
 
 ---
 ## Level 2
@@ -1214,14 +963,7 @@ $>./add_prime_sum | cat -e
 ```
 
 #### Proposed solution
-
 #todo
-
-1. X
-
-```
-X
-```
 
 ---
 ### epur_str
@@ -1247,14 +989,7 @@ $
 ```
 
 #### Proposed solution
-
 #todo
-
-1. X
-
-```
-X
-```
 
 ---
 ### expand_str
@@ -1280,14 +1015,7 @@ $
 ```
 
 #### Proposed solution
-
 #todo
-
-1. X
-
-```
-X
-```
 
 ---
 ### ft_atoi_base
@@ -1309,14 +1037,7 @@ int ft_atoi_base(const char *str, int str_base);
 ```
 
 #### Proposed solution
-
 #todo
-
-1. X
-
-```
-X
-```
 
 ---
 ### ft_list_size
@@ -1343,14 +1064,7 @@ typedef struct  s_list
 ```
 
 #### Proposed solution
-
 #todo
-
-1. X
-
-```
-X
-```
 
 ---
 ### ft_range
@@ -1378,14 +1092,7 @@ Examples:
 ```
 
 #### Proposed solution
-
 #todo
-
-1. X
-
-```
-X
-```
 
 ---
 ### ft_rrange
@@ -1411,14 +1118,7 @@ Examples:
 ```
 
 #### Proposed solution
-
 #todo
-
-1. X
-
-```
-X
-```
 
 ---
 ### hidenp
@@ -1450,14 +1150,7 @@ $
 ```
 
 #### Proposed solution
-
 #todo
-
-1. X
-
-```
-X
-```
 
 ---
 ### lcm
@@ -1481,14 +1174,7 @@ unsigned int    lcm(unsigned int a, unsigned int b);
 ```
 
 #### Proposed solution
-
 #todo
-
-1. X
-
-```
-X
-```
 
 ---
 ### paramsum
@@ -1513,14 +1199,7 @@ $>./paramsum | cat -e
 ```
 
 #### Proposed solution
-
 #todo
-
-1. X
-
-```
-X
-```
 
 ---
 ### pgcd
@@ -1551,14 +1230,7 @@ $
 ```
 
 #### Proposed solution
-
 #todo
-
-1. X
-
-```
-X
-```
 
 ---
 ### print_hex
@@ -1585,14 +1257,7 @@ $
 ```
 
 #### Proposed solution
-
 #todo
-
-1. X
-
-```
-X
-```
 
 ---
 ### rstr_capitalizer
@@ -1623,14 +1288,7 @@ seconD tesT A littlE biT   moaR compleX$
 ```
 
 #### Proposed solution
-
 #todo
-
-1. X
-
-```
-X
-```
 
 ---
 ### str_capitalizer
@@ -1662,14 +1320,7 @@ __second Test A Little Bit   Moar Complex$
 ```
 
 #### Proposed solution
-
 #todo
-
-1. X
-
-```
-X
-```
 
 ---
 ### tab_mult
@@ -1712,15 +1363,7 @@ $
 ```
 
 #### Proposed solution
-
 #todo
-
-1. X
-
-```
-X
-```
-
 
 ---
 ## Level 3
@@ -1772,202 +1415,88 @@ FFF0000F
 ```
 
 #### Proposed solution
-
 #todo
-
-1. X
-
-```
-X
-```
 
 ---
 ### fprime
 
 #todo
-```
-Expected files   :
-Allowed functions:
---------------------------------------------------------------------------------
-
-```
 
 #### Proposed solution
-
 #todo
-
-1. X
-
-```
-X
-```
 
 ---
 ### ft_itoa
 
 #todo
-```
-Expected files   :
-Allowed functions:
---------------------------------------------------------------------------------
-
-```
 
 #### Proposed solution
-
 #todo
-
-1. X
-
-```
-X
-```
 
 ---
 ### ft_list_foreach
 
 #todo
-```
-Expected files   :
-Allowed functions:
---------------------------------------------------------------------------------
-
-```
 
 #### Proposed solution
-
 #todo
-
-1. X
-
-```
-X
-```
 
 ---
 ### ft_list_remove_if
 
 #todo
-```
-Expected files   :
-Allowed functions:
---------------------------------------------------------------------------------
-
-```
 
 #### Proposed solution
-
 #todo
-
-1. X
-
-```
-X
-```
 
 ---
 ### ft_split
 
 #todo
-```
-Expected files   :
-Allowed functions:
---------------------------------------------------------------------------------
 
-```
-
+---
 #### Proposed solution
-
 #todo
-
-1. X
-
-```
-X
-```
 
 ---
 ### rev_wstr
 
 #todo
-```
-Expected files   :
-Allowed functions:
---------------------------------------------------------------------------------
-
-```
 
 #### Proposed solution
-
 #todo
-
-1. X
-
-```
-X
-```
 
 ---
 ### rostring
 
 #todo
-```
-Expected files   :
-Allowed functions:
---------------------------------------------------------------------------------
-
-```
 
 #### Proposed solution
-
 #todo
-
-1. X
-
-```
-X
-```
 
 ---
 ### sort_int_tab
 
 #todo
-```
-Expected files   :
-Allowed functions:
---------------------------------------------------------------------------------
-
-```
 
 #### Proposed solution
-
 #todo
-
-1. X
-
-```
-X
-```
 
 ---
 ### sort_list
 
 #todo
-```
-Expected files   :
-Allowed functions:
---------------------------------------------------------------------------------
-
-```
 
 #### Proposed solution
-
 #todo
 
-1. X
+---
+## Resources used
 
-```
-X
-```
+[Italo Almeida](https://github.com/italoalmeida0): [ExamPrep](igomes-d_ExamPrep.pdf) guide
 
+[Walter Cruz: 42-Exams-Practice](https://github.com/waltergcc/42-Exams-Practice/)
 
+[Gabriel Barbosa: examRankExercises](https://github.com/ghenriqub/examRankExercises)
+
+[42exam.net](https://rank02.42exam.net/)
