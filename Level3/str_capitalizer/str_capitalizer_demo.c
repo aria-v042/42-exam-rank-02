@@ -4,18 +4,18 @@
 #include <unistd.h>
 int main(int ac, char **av)
 {
-	int i; // iterate each argument
-	int j; // iterate the characters of each arg
+	int i; // iterate the list of arguments -> av[i]
+	int j; // iterate the characters of each arg -> av[i][j]
 
-	if (ac == 1) // if no args except program name
+	if (ac == 1) // if no args (except program name)
 	{
 		write(1, "\n", 1);
 		return (0);
 	}
-	i = 1; // start in 1st arg after program name
+	i = 1; // start in 1st arg (after program name)
 	while (av[i])
 	{
-		j = 0; // always reset position to 0
+		j = 0; // always reset position to 0 for each arg
 		while (av[i][j])
 		{
 			// write while spaces/tabs
