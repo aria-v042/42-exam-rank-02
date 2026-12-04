@@ -1,10 +1,10 @@
 
 Level 1
 
-- [ ] aff_a #todo sub
-- [ ] aff_first_param #todo sub
-- [ ] aff_last_param #todo sub
-- [ ] aff_z #todo sub
+- [ ] aff_a
+- [ ] aff_first_param
+- [ ] aff_last_param
+- [ ] aff_z
 - [ ] first_word
 - [ ] fizzbuzz
 - [ ] ft_putstr
@@ -48,7 +48,7 @@ Level 3
 
 - [x] add_prime_sum
 - [x] epur_str
-- [ ] expand_str
+- [x] expand_str
 - [x] ft_atoi_base
 - [ ] ft_list_size
 - [ ] ft_range
