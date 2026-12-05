@@ -51,15 +51,15 @@ Level 3
 - [x] expand_str
 - [x] ft_atoi_base
 - [ ] ft_list_size
-- [ ] ft_range
-- [ ] ft_rrange
+- [x] ft_range
+- [x] ft_rrange
 - [x] hidenp
-- [ ] lcm
-- [ ] paramsum
-- [ ] pgcd
+- [x] lcm
+- [x] paramsum
+- [x] pgcd
 - [x] print_hex
-- [ ] rstr_capitalizer
-- [ ] str_capitalizer
+- [x] rstr_capitalizer
+- [x] str_capitalizer
 - [ ] tab_mult
 
 Level 4
