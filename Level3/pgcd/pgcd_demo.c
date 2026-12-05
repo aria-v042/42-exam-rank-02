@@ -5,6 +5,7 @@ int	main(int ac, char **av)
 {
 	int	a;
 	int	b;
+	int temp;
 
 	if (ac != 3) // if params not 2, newline and return
 	{
@@ -16,7 +17,7 @@ int	main(int ac, char **av)
 	b = atoi(av[2]);
 	while (a != 0) // Euclid's algorithm:
 	{
-		int temp = a;
+		temp = a;
 		a = b % a; // when "a", the remainder of b/a, is 0 ...
 		b = temp; // ... "b" will be the Greatest Common Divisor
 	}

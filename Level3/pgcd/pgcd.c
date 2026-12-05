@@ -5,6 +5,7 @@ int	main(int ac, char **av)
 {
 	int	a;
 	int	b;
+	int temp;
 
 	if (ac != 3)
 	{
@@ -15,7 +16,7 @@ int	main(int ac, char **av)
 	b = atoi(av[2]);
 	while (a != 0)
 	{
-		int temp = a;
+		temp = a;
 		a = b % a;
 		b = temp;
 	}
