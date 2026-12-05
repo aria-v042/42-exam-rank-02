@@ -17,7 +17,7 @@ Level 1
 - [ ] rev_print
 - [ ] rot_13
 - [ ] rotone
-- [ ] search_and_replace
+- [x] search_and_replace
 - [ ] ulstr
 
 Level 2
