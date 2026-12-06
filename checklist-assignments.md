@@ -11,8 +11,8 @@ Level 1
 - [ ] ft_strcpy
 - [ ] ft_strlen
 - [ ] ft_swap
-- [ ] maff_alpha #todo sub
-- [ ] maff_revalpha #todo sub
+- [x] maff_alpha
+- [x] maff_revalpha
 - [ ] repeat_alpha
 - [ ] rev_print
 - [ ] rot_13
