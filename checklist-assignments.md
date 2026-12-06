@@ -50,7 +50,7 @@ Level 3
 - [x] epur_str
 - [x] expand_str
 - [x] ft_atoi_base
-- [ ] ft_list_size
+- [x] ft_list_size
 - [x] ft_range
 - [x] ft_rrange
 - [x] hidenp
