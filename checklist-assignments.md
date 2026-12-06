@@ -69,7 +69,7 @@ Level 4
 - [ ] ft_itoa
 - [ ] ft_list_foreach #todo sub
 - [ ] ft_list_remove_if #todo sub
-- [ ] ft_split
+- [x] ft_split
 - [ ] rev_wstr
 - [ ] rostring
 - [ ] sort_int_tab #todo sub
