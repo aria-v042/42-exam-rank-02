@@ -60,7 +60,7 @@ Level 3
 - [x] print_hex
 - [x] rstr_capitalizer
 - [x] str_capitalizer
-- [ ] tab_mult
+- [x] tab_mult
 
 Level 4
 
