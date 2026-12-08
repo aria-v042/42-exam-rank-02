@@ -18,7 +18,7 @@ int	*ft_rrange(int start, int end)
 	// get absolute value of distance since length can't be negative
 	len = absolute(end - start) + 1;
 	// Allocate memory for "len" times the size of an integer
-	range = malloc(len * sizeof(int));
+	range = malloc(sizeof(int) * len);
 	
 	// Get each number in the range
 	i = 0;

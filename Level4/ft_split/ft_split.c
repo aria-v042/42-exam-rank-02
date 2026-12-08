@@ -5,7 +5,7 @@ char	**ft_split(char *str)
 	int i; // str[i]
 	int w; // split[w]
 	int iw; // split[w][iw]
-	char **split = malloc(1000 * sizeof(char *));
+	char **split = malloc(sizeof(char *) * 1000);
 
 	w = 0;
 	i = 0;
@@ -17,7 +17,7 @@ char	**ft_split(char *str)
 		}
 		else
 		{
-			split[w] = malloc(1000 * sizeof(char));
+			split[w] = malloc(sizeof(char) * 1000);
 			iw = 0;
 			while (str[i] > ' ') // while word char
 			{

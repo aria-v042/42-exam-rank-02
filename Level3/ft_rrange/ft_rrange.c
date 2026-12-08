@@ -15,7 +15,7 @@ int	*ft_rrange(int start, int end)
 	int *range;
 
 	len = absolute(end - start) + 1;
-	range = malloc(len * sizeof(int));
+	range = malloc(sizeof(int) * len);
 	
 	i = 0;
 	while (i < len)

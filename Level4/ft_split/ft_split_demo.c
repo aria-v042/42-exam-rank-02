@@ -7,7 +7,7 @@ char	**ft_split(char *str)
 	int iw; // split[w][iw] -> each index (position) in split word
 
 	// allocate memory for 1000 words (to avoid counting words)
-	char **split = malloc(1000 * sizeof(char *));
+	char **split = malloc(sizeof(char *) * 1000);
 
 	w = 0; // start at position 0 of split words array
 	i = 0;
@@ -19,7 +19,7 @@ char	**ft_split(char *str)
 		}
 		else
 		{	// allocate memory for word of 1000 chars (to avoid counting)
-			split[w] = malloc(1000 * sizeof(char));
+			split[w] = malloc(sizeof(char) * 1000);
 
 			iw = 0; // reset split word position
 			while (str[i] > ' ') // while word character
