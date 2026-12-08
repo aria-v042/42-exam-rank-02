@@ -1,15 +1,23 @@
+/*
+ * ft_itoa
+ * -------
+ * Copy number to "long" type variable. Count number's digits
+ * (including sign). Allocate memory for digits + '\0'. Including '\0',
+ * fill string from the end using n%10 and n/10. Handle 0 specially.
+ * If negative, place '-' at the beginning and convert to positive.
+ */
 #include <stdlib.h>
 
 int ft_numlen(long n)
 {
-	int len = 0;
+	int len;
 
-	if (n <= 0)
-	{
-		len++;
-		n = -n;
-	}
-	while (nbr > 0)
+	if (n > 0)
+		len = 0;
+	else
+		len = 1;
+
+	while (n)
 	{
 		len++;
 		n = n / 10;
@@ -17,40 +25,55 @@ int ft_numlen(long n)
 	return (len);
 }
 
-char	*ft_itoa(int nbr)
+char *ft_itoa(int nbr)
 {
-	int i;
-	int len;
-	char *str;
 	long n = nbr;
 
-	// get the number's length
-	len = ft_numlen(n);
+	int i = ft_numlen(n);
+	char *str = malloc(i + 1);
 
-	// allocate memory for a string with the
-	// number's length +1 for the NULL terminator
-	str = malloc(len + 1)
-	
-	str[len] = '\0'; // put NULL at the end of the string
+	str[i] = '\0';
+	i--;
 
-	if (n = 0)
+	if (n == 0) 
 	{
-		str[0] = 0;
+		str[i] = '0';
 		return (str);
 	}
-	
 	if (n < 0)
 	{
 		str[0] = '-';
 		n = -n;
 	}
-
-	i = len;
-	while (n != 0)
-	{
+	while (n)
+	{   
 		str[i] = '0' + (n % 10);
 		n = n / 10;
 		i--;
 	}
 	return (str);
 }
+/*
+// TEST:
+#include <stdio.h>
+int main(int ac, char **av)
+{
+	if (ac > 1)
+	{
+		int i = 1;
+		while (av[i])
+		{
+			int n = atoi(av[i]);
+			char* str = ft_itoa(n);
+			printf("ft_itoa(%d) -> \"%s\"\n", n, str);
+			free(str);
+			i++;
+		}
+	}
+	else
+	{
+		printf("\n");
+	}
+	return (0);
+}
+*/
