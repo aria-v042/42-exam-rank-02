@@ -66,11 +66,11 @@ Level 4
 
 - [ ] flood_fill
 - [ ] fprime
-- [ ] ft_itoa
+- [x] ft_itoa
 - [ ] ft_list_foreach #todo sub
 - [ ] ft_list_remove_if #todo sub
 - [x] ft_split
-- [ ] rev_wstr
+- [ ] rev_wstr #wip
 - [ ] rostring
 - [ ] sort_int_tab #todo sub
 - [ ] sort_list
