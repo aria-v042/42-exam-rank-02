@@ -26,19 +26,19 @@ Level 2
 - [ ] camel_to_snake
 - [ ] do_op
 - [x] ft_atoi
-- [ ] ft_strchr #todo sub
+- [ ] ft_strchr
 - [ ] ft_strcmp
 - [ ] ft_strcspn
 - [ ] ft_strdup
-- [ ] ft_strpbrk #todo sub
-- [ ] ft_strrev #todo sub
-- [ ] ft_strspn #todo sub
+- [ ] ft_strpbrk
+- [ ] ft_strrev
+- [ ] ft_strspn
 - [ ] inter
 - [ ] is_power_of_2
 - [ ] last_word
 - [x] max
 - [ ] print_bits
-- [ ] reverse_bits #todo sub
+- [ ] reverse_bits
 - [ ] snake_to_camel
 - [ ] swap_bits
 - [x] union

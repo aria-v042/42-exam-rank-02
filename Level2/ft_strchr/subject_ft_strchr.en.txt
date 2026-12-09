@@ -1,0 +1,10 @@
+Assignment name	: ft_strchr
+Expected files	: ft_strchr.c
+Allowed functions:
+---------------------------------------------------------------
+
+Reproduce the behavior of the function strchr (man strchr).
+
+The function must be declared as follows:
+
+char	*ft_strchr(const char *s, int c);
