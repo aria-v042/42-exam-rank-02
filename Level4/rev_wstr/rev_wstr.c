@@ -1,17 +1,52 @@
 /*
  * rev_wstr
  * --------
- * Go to the end of the string. Walk backwards inside the string. Each
- * time you find a word boundary (space), write word from start to end,
- * then write a space if you didn't reach the strings 1st position.
+ * Use ft_split() to split the 1st argument's words into a **words list.
+ * Move to the end of the list. Print words from the last word down to
+ * the first, with a space after each except for the first word, as its
+ * being printed at the end. If not 1 param, write newline.
  */
 #include <unistd.h>
+#include <stdlib.h>
+
+char **ft_split(char *str)
+{
+	int i; // str[i]
+	int w; // words[w]
+	int iw; // words[w][iw]
+	char **words = malloc(sizeof(char *) * 1000);
+
+	i = 0;
+	w = 0;
+	while (str[i])
+	{
+		if (str[i] <= ' ')
+		{
+			i++;
+		}
+		else
+		{
+			words[w] = malloc(1000);
+			iw = 0;
+			while (str[i] > ' ')
+			{
+				words[w][iw] = str[i];
+				i++;
+				iw++;
+			}
+			words[w][iw] = '\0';
+			w++;
+		}
+	}
+	words[w] = NULL;
+	return (words);
+}
 
 int main(int ac, char **av)
 {
-	int i; // av[1][i]
-	int start; // word start position
-	int end; // word end position
+	int w; // words[w]
+	int iw; // words[w][iw]
+	char **words;
 
 	if (ac != 2)
 	{
@@ -19,27 +54,29 @@ int main(int ac, char **av)
 		return (0);
 	}
 
-	i = 0;
-	while (av[1][i]) // reach NULL and re-enter string
-	{
-		i++;
-	}
-	i--;
+	words = ft_split(av[1]); // get av[1] words
 
-	while (i >= 0) // walk backwards while in string
+	w = 0;
+	while (words[w]) // move to last word
 	{
-		end = i;
-		while (i >= 0 && av[1][i] != ' ') // save end and find start
+		w++;
+	}
+	w--;
+
+	while (w >= 0) // iterate in reverse
+	{
+		iw = 0;
+		while (words[w][iw]) // write each word
 		{
-			i--;
+			write(1, &words[w][iw], 1);
+			iw++;
 		}
-		start = i + 1;
-
-		write(1, &av[1][start], end - start + 1); // write word
-		if (i > 0)
-			write(1, " ", 1); // write space between words
-		i--;
+		if (w > 0) // separate words with space
+		{
+			write(1, " ", 1);
+		}
+		w--;
 	}
-	write(1, "\n", 1);
+	write(1, "\n", 1); // newline
 	return (0);
 }

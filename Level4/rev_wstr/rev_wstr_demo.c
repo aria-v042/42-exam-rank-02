@@ -1,50 +1,83 @@
 /*
  * rev_wstr
  * --------
- * Go to the end of the string. Walk backwards inside the string. Each
- * time you find a word boundary (space), write word from start to end,
- * then write a space if you didn't reach the strings 1st position.
+ * Use ft_split() to split the 1st argument's words into a **words list.
+ * Move to the end of the list. Print words from the last word down to
+ * the first, with a space after each except for the first word, as its
+ * being printed at the end. If not 1 param, write newline.
  */
 #include <unistd.h>
+#include <stdlib.h>
 
-int main(int ac, char** av)
+char **ft_split(char *str)
 {
-	int i; // av[1][i]
-	int start; // position where current word starts
-	int end; // position where current word ends
+	int i; // str[i]
+	int w; // words[w]
+	int iw; // words[w][iw]
+	char **words = malloc(sizeof(char *) * 1000);
 
-	if (ac != 2) // params not 1
+	i = 0;
+	w = 0;
+	while (str[i])
+	{
+		if (str[i] <= ' ')
+		{
+			i++;
+		}
+		else
+		{
+			words[w] = malloc(1000);
+			iw = 0;
+			while (str[i] > ' ')
+			{
+				words[w][iw] = str[i];
+				i++;
+				iw++;
+			}
+			words[w][iw] = '\0';
+			w++;
+		}
+	}
+	words[w] = NULL;
+	return (words);
+}
+
+int main(int ac, char **av)
+{
+	int w; // words[w]
+	int iw; // words[w][iw]
+	char **words; // list of words in av[1]
+
+	if (ac != 2) // if not 1 param
 	{
 		write(1, "\n", 1);
 		return (0);
 	}
 
-	i = 0;
-	while (av[1][i]) // move until the end (NULL) of 1st param
-	{
-		i++;
-	}
-	i--; // move back to the params last character
+	words = ft_split(av[1]); // get list of words in av[1]
 
-	// while inside the param
-	while (i >= 0) 
+	w = 0;
+	while (words[w]) // move to end of words list (reach NULL)
 	{
-		end = i; // save position as potential word's end
-		while (i >= 0 && av[1][i] != ' ') // while in param AND not ' '
-		{	                              
-			i--; // walk backwards until we exit the word
+		w++;
+	}
+	w--; // jump back to last word in list
+
+	// display words in reverse order, separated by spaces
+	while (w >= 0)
+	{
+		iw = 0; // reset index of word
+		while (words[w][iw]) // write current word
+		{
+			write(1, &words[w][iw], 1);
+			iw++;
 		}
-		start = i + 1; // once outside, save last word index as its start
-
-		// starting from the address of the word's start, write as many
-		// chars as the word's length (writes 0 chars if not a word)
-		write(1, &av[1][start], end - start + 1);
-
-		if (i > 0) // if not at the 1st position of the param,
-			write(1, " ", 1); // write a space to separate words
-
-		i--; // keep moving backwards
+		if (w > 0) // if first word, no separator needed
+		{
+			write(1, " ", 1); // print space between words
+		}
+		w--; // move to prev word
 	}
-	write(1, "\n", 1);
+	write(1, "\n", 1); // newline at the end
 	return (0);
 }
