@@ -60,7 +60,7 @@ int main(int ac, char **av)
 	while (words[w])
 	{
 		iw = 0;
-		while (words[w][iw])
+		while (words[w][iw]) // write each word
 		{
 			write(1, &words[w][iw], 1);
 			iw++;
