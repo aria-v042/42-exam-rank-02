@@ -1,0 +1,60 @@
+/*
+ * rostring
+ * --------
+ * Skip white spaces. Get the start of the 1st word and the index where
+ * we exit it. Iterate remaining string, printing all characters that
+ * belong to a word and then a space as separator. If a 1st word was
+ * found, write all of its characters. Newline at the end.
+ * If less than 1 param, write a newline.
+ */
+#include <unistd.h>
+
+int main(int ac, char **av)
+{
+	int i; // av[1][i]
+	int start_1st; // 1st word start
+	int exit_1st; // index after 1st word
+
+	if (ac < 2) // if less than 1 param
+	{
+		write(1, "\n", 1);
+		return (0);
+	}
+
+	i = 0;
+	while (av[1][i] <= ' ') // skip white spaces
+	{
+		i++;
+	}
+
+	start_1st = i;
+	while (av[1][i] > ' ') // get 1st word limits
+	{
+		i++;
+	}
+	exit_1st = i;
+
+	while (av[1][i]) // process other words
+	{
+		while (av[1][i] && av[1][i] <= ' ')
+		{
+			i++;
+		}
+		
+		if (av[1][i])
+		{
+			while (av[1][i] > ' ')
+			{
+				write(1, &av[1][i], 1);
+				i++;
+			}
+			write(1, " ", 1);
+		}
+	}
+	if (exit_1st > start_1st) // print 1st word, if any
+	{
+		write(1, &av[1][start_1st], exit_1st - start_1st);
+	}
+	write(1, "\n", 1);
+	return (0);
+}
