@@ -1,50 +1,59 @@
+/*
+ * ft_split
+ * --------
+ * Allocate memory for 1000 strings (words list). Iterate string: if
+ * whitespace, skip; else, allocate word with 1000 chars and copy word
+ * characters from the string to the words list. Null terminate each
+ * word and, at the end, the list itself.
+ */
 #include <stdlib.h>
 
 char	**ft_split(char *str)
 {
 	int i; // str[i] -> iterate string
-	int w; // split[w] -> each word in split words array
-	int iw; // split[w][iw] -> each index (position) in split word
+	int w; // words[w] -> index of words list: gets a word from list
+	int iw; // words[w][iw] -> index of a word
 
-	// allocate memory for 1000 words (to avoid counting words)
-	char **split = malloc(sizeof(char *) * 1000);
+	// allocate memory for 1000 strings (to avoid counting words)
+	char **words = malloc(sizeof(char *) * 1000);
 
-	w = 0; // start at position 0 of split words array
-	i = 0;
-	while (str[i])
+	
+	i = 0; // start at str[0]
+	w = 0; // start at word[0] (1st word)
+	while (str[i]) // iterate string
 	{
 		if (str[i] <= ' ') // if space or any char before (\t, \n, etc.)
 		{
-			i++; // advance spaces/tabs/etc
+			i++; // skip it
 		}
 		else
-		{	// allocate memory for word of 1000 chars (to avoid counting)
-			split[w] = malloc(sizeof(char) * 1000);
+		{	// allocate memory for 1000 chars (to avoid counting)
+			words[w] = malloc(1000);
 
-			iw = 0; // reset split word position
-			while (str[i] > ' ') // while word character
+			iw = 0; // start each word from index 0
+			while (str[i] > ' ') // while str[i] is a word character
 			{
-				split[w][iw] = str[i]; // copy each word char to split[w]
+				words[w][iw] = str[i]; // copy each char to words[w]
 				i++; // next str position
-				iw++; // next split[w] position
+				iw++; // next words[w] position
 			}
-			split[w][iw] = '\0'; // NULL terminate the word in split[w]
-			w++; // next position in split array
+			words[w][iw] = '\0'; // NULL terminate each word
+			w++; // next position in words list
 		}
 	}
-	split[w] = NULL; // NULL terminate the array of words
-	return (split);
+	words[w] = NULL; // NULL terminate the words list
+	return (words);
 }
 // Example:
 //
 // char *str = "write a function"
-// char **split = "write" "a" "function"
+// char **words = "write" "a" "function"
 //
 //   [write a function] <-- str
 // i  0123456789......
 //
 //     w
-//     0 [write]   <------ split
+//     0 [write]   <------ words
 // iw     01234	           |  |
 //     1 [a]   <-----------'  |
 // iw     0                   |
@@ -52,5 +61,28 @@ char	**ft_split(char *str)
 // iw     01234567
 //
 // str[9] = 'u'
-// split[2] = "function"
-// split[2][1] = 'u'
+// words[2] = "function"
+// words[2][1] = 'u'
+
+/*
+// TEST:
+#include <stdio.h>
+int	main(int ac, char **av)
+{
+	if (ac == 2)
+	{
+		char **split = ft_split(av[1]);
+		int w = 0;
+		while (split[w])
+		{
+			printf("split[%d] = \"%s\"\n", w, split[w]);
+			free(split[w]);
+			w++;
+		}
+		free(split);
+	}
+	else
+		printf("\n");
+	return (0);
+}
+*/
