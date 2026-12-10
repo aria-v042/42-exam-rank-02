@@ -72,5 +72,5 @@ Level 4
 - [x] ft_split
 - [x] rev_wstr
 - [x] rostring
-- [ ] sort_int_tab
+- [x] sort_int_tab
 - [ ] sort_list
