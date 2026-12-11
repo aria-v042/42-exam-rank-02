@@ -18,8 +18,10 @@ void putnbr(int n)
 
 int	main(int ac, char **av)
 {
+	(void)av;
+
 	putnbr(ac - 1);
 	write(1, "\n", 1);
-	(void) av;
+
 	return (0);
 }
