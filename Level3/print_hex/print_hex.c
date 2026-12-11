@@ -55,7 +55,7 @@ int main(int ac, char **av)
 	if (n < 0)
 	{
 		write(1, "-", 1);
-		n = n * -1;
+		n = -n;
 	}
 	putnbr_16(n);
 	write(1, "\n", 1);
