@@ -42,26 +42,25 @@ int ft_atoi(char *str)
 
 int main(int ac, char **av)
 {
-	int n; // store parameter as an integer, after atoi
-	int mult; // multiplier (1..9)
+	int n; // ft_atoi(av[1])
+	int mult; // 1 to 9
 
-	if (ac == 1) // no parameters (only program name)
+	if (ac == 1)
 	{
 		write(1, "\n", 1);
 		return (0);
 	}
 
-	n = ft_atoi(av[1]); // get arg as integer
-
+	n = ft_atoi(av[1]);
 	mult = 1;
-	while (mult <= 9) // multiply number by 1 through 9
+	while (mult <= 9)
 	{
 		putnbr(mult);
-		write(1, " x ", 3); // write symbols w spaces (3 chars)
+		write(1, " x ", 3);
 		putnbr(n);
 		write(1, " = ", 3);
-		putnbr(mult * n); // print result of (n * mult)
-		write(1, "\n", 1); // newline at the end
+		putnbr(mult * n);
+		write(1, "\n", 1);
 		mult++;
 	}
 	return (0);
