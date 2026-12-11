@@ -1,12 +1,20 @@
 #include <stdlib.h>
 
+int absolute(int n)
+{
+	if (n < 0)
+		return (-n);
+	else
+		return (n);
+}
+
 int	*ft_range(int start, int end)
 {
 	int i;
 	int len;
 	int *range;
 
-	len = (start < end) ? (end - start + 1) : (start - end + 1);
+	len = absolute(end - start) + 1;
 	range = malloc(sizeof(int) * len);
 	
 	i = 0;
@@ -20,8 +28,9 @@ int	*ft_range(int start, int end)
 	}
 	return (range);
 }
+
 /*
-// Test: cc -Wall -Wextra -Werror ft_range.c && ./a.out && rm a.out
+// TEST:
 #include <stdio.h>
 void test(int start, int end)
 {
@@ -38,6 +47,7 @@ void test(int start, int end)
 		i++;
 	}
 }
+
 int	main(void)
 {
 	test(1, 3);

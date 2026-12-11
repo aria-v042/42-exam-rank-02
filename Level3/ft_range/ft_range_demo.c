@@ -1,22 +1,15 @@
 #include <stdlib.h>
 
-int absolute(int n) // get absolute value of "n"
-{
-	if (n < 0) // if "n" is negative
-		return (-n); // return -n to get the positive value
-	else
-		return (n);
-}
-
 int	*ft_range(int start, int end)
 {
 	int i; // iterate range of numbers
 	int len; // length: how many numbers in the range
 	int *range; // array of integers to return
 
-	// Length is the distance from start to end +1
-	// get absolute value of distance since length can't be negative
-	len = absolute(end - start) + 1;
+	// Length is the positive distance from start to end +1
+	// To get correct length, do <larger> - <smaller> + 1
+	len = (end > start) ? (end - start + 1) : (start - end + 1);
+
 	// Allocate memory for "len" times the size of an integer
 	range = malloc(sizeof(int) * len);
 	

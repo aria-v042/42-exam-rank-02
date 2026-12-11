@@ -1,20 +1,12 @@
 #include <stdlib.h>
 
-int absolute(int n)
-{
-	if (n < 0)
-		return (-n);
-	else
-		return (n);
-}
-
 int	*ft_rrange(int start, int end)
 {
 	int i;
 	int len;
 	int *range;
 
-	len = absolute(end - start) + 1;
+	len = (end > start) ? (end - start + 1) : (start - end + 1);
 	range = malloc(sizeof(int) * len);
 	
 	i = 0;
