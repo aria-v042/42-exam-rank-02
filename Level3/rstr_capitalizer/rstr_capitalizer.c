@@ -6,7 +6,6 @@ int main(int ac, char **av)
 {
 	int i;
 	int j;
-	char next;
 	int is_last;
 
 	if (ac == 1)
@@ -20,8 +19,7 @@ int main(int ac, char **av)
 		j = 0;
 		while (av[i][j])
 		{
-			next = av[i][j + 1];
-			if (next && next != ' ' && next != '\t')
+			if (av[i][j + 1] > ' ')
 				is_last = 0;
 			else
 				is_last = 1;

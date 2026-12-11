@@ -18,7 +18,7 @@ int main(int ac, char **av)
 		j = 0;
 		while (av[i][j])
 		{
-			while (av[i][j] == ' ' || av[i][j] == '\t')
+			while (av[i][j] && av[i][j] <= ' ')
 			{
 				write(1, &av[i][j], 1);
 				j++;
@@ -26,14 +26,14 @@ int main(int ac, char **av)
 			if (av[i][j])
 			{
 				if (av[i][j] >= 'a' && av[i][j] <= 'z')
-					av[i][j] = av[i][j] - 32;
+					av[i][j] -= 32;
 				write(1, &av[i][j], 1);
 				j++;
 			}
-			while (av[i][j] && av[i][j] != ' ' && av[i][j] != '\t')
+			while (av[i][j] > ' ')
 			{
 				if (av[i][j] >= 'A' && av[i][j] <= 'Z')
-					av[i][j] = av[i][j] + 32;
+					av[i][j] += 32;
 				write(1, &av[i][j], 1);
 				j++;
 			}
