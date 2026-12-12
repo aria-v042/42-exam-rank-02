@@ -2,8 +2,8 @@
 
 int	main(int ac, char **av)
 {
-	int	i = 0;
-	int	j = 0;
+	int	i;
+	int	j;
 
 	if (ac != 3)
 	{
@@ -11,6 +11,8 @@ int	main(int ac, char **av)
 		return (0);
 	}
 
+	i = 0;
+	j = 0;
 	while (av[1][i] && av[2][j])
 	{
 		if (av[1][i] == av[2][j]) 

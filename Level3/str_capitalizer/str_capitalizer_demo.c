@@ -2,6 +2,7 @@
  * str_capitalizer
  */
 #include <unistd.h>
+
 int main(int ac, char **av)
 {
 	int i; // iterate the list of arguments -> av[i]
@@ -12,6 +13,7 @@ int main(int ac, char **av)
 		write(1, "\n", 1);
 		return (0);
 	}
+
 	i = 1; // start in 1st arg (after program name)
 	while (av[i])
 	{
@@ -19,7 +21,7 @@ int main(int ac, char **av)
 		while (av[i][j])
 		{
 			// write while spaces/tabs
-			while (av[i][j] == ' ' || av[i][j] == '\t')
+			while (av[i][j] && av[i][j] <= ' ')
 			{
 				write(1, &av[i][j], 1);
 				j++;
@@ -28,15 +30,15 @@ int main(int ac, char **av)
 			if (av[i][j])
 			{
 				if (av[i][j] >= 'a' && av[i][j] <= 'z') // if lowercase
-					av[i][j] = av[i][j] - 32; // capitalize
+					av[i][j] -= 32; // capitalize
 				write(1, &av[i][j], 1);
 				j++;
 			}
 			// write word characters until NULL or a space/tab
-			while (av[i][j] && av[i][j] != ' ' && av[i][j] != '\t')
+			while (av[i][j] > ' ')
 			{
 				if (av[i][j] >= 'A' && av[i][j] <= 'Z') // if uppercase
-					av[i][j] = av[i][j] + 32; // convert to lowercase
+					av[i][j] += 32; // convert to lowercase
 				write(1, &av[i][j], 1);
 				j++;
 			}

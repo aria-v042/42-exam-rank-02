@@ -35,8 +35,9 @@ int ft_atoi_base(const char *str, int str_base)
 	}
 	return (result * sign); // Convert to correct sign
 }
+
 /*
-// Tester: cc -Wall -Wextra -Werror ft_atoi_base.c && ./a.out
+// TEST:
 #include <stdio.h>
 
 int	main(void)

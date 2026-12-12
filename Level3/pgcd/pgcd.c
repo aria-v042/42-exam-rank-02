@@ -12,6 +12,7 @@ int	main(int ac, char **av)
 		printf("\n");
 		return (0);
 	}
+
 	a = atoi(av[1]);
 	b = atoi(av[2]);
 	while (a != 0)

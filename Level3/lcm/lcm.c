@@ -19,10 +19,12 @@ unsigned int	lcm(unsigned int a, unsigned int b)
 	else
 		return ((a * b) / pgcd(a, b));
 }
+
 /*
-// Test:
+// TEST:
 #include <stdio.h>
 #include <stdlib.h>
+
 int	main(int ac, char **av)
 {
 	if (ac == 3)

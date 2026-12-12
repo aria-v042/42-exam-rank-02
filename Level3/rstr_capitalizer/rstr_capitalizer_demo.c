@@ -14,7 +14,6 @@ int main(int ac, char **av)
 {
 	int i; // iterate the list of arguments -> av[i]
 	int j; // iterate the characters in current arg -> av[i][j]
-	char next; // get the character in the position ahead -> av[i][j + 1]
 	int is_last; // "1" if char is the last char in a word, "0" if not
 
 	if (ac == 1) // if no args (except program name)
@@ -22,17 +21,22 @@ int main(int ac, char **av)
 		write(1, "\n", 1);
 		return (0);
 	}
+
 	i = 1; // start in 1st arg (after program name)
 	while (av[i])
 	{
 		j = 0; // always reset position to 0 for each arg
 		while (av[i][j])
 		{
-			next = av[i][j + 1]; // get the character ahead
-			if (next && next != ' ' && next != '\t')
-				is_last = 0; // if next is not space/tab or NULL, not last
+			// if char in the next position (j+1) is still a word char
+			if (av[i][j + 1] > ' ');
+			{
+				is_last = 0; // we're NOT at the last char of this word
+			}
 			else
-				is_last = 1; // else, this is the last char in a word
+			{
+				is_last = 1; // else, this is the last char in the word
+			}
 
 			if (is_last)
 			{ // if last char in a word:

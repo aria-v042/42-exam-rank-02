@@ -1,9 +1,3 @@
-/*
- * ft_list_size
- *
- * Same logic as ft_strlen, but with a linked list.
- *
- */
 typedef struct s_list
 {
 	struct s_list	*next;

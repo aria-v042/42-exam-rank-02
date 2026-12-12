@@ -1,11 +1,9 @@
-/*
- * rstr_capitalizer
- */
 #include <unistd.h>
+
 int main(int ac, char **av)
 {
-	int i;
-	int j;
+	int i;			// av[i]
+	int j;			// av[i][j]
 	int is_last;
 
 	if (ac == 1)
@@ -13,7 +11,8 @@ int main(int ac, char **av)
 		write(1, "\n", 1);
 		return (0);
 	}
-	i = 1;
+
+	i = 1;			// start in 1st arg
 	while (av[i])
 	{
 		j = 0;

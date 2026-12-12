@@ -1,10 +1,8 @@
 /*
  * epur_str
  *
- * > Iterate the string
- * >> Skip white spaces
- * >> If we're past the first word, write a " " as separator
- * >> Write each word character by character
+ * Iterate the string. Skip white spaces. If we're past the first word,
+ * write a " " as separator. Write each word character by character.
  */
 #include <unistd.h>
 int main(int ac, char **av)
@@ -12,8 +10,6 @@ int main(int ac, char **av)
 	int i;
 	int after_first = 0; // Flag if we are past the first word, in order to
 						 // print spaces between words
-
-
 	if (ac != 2)
 	{
 		write(1, "\n", 1);
@@ -23,7 +19,7 @@ int main(int ac, char **av)
 	i = 0;
 	while (av[1][i])
 	{
-		while (av[1][i] == ' ' || av[1][i] == '\t')
+		while (av[1][i] && av[1][i] <= ' ')
 		{
 			i++; // Skip white spaces until a word
 		}
@@ -33,7 +29,7 @@ int main(int ac, char **av)
 							  // before writing the next word 
 		}
 		// Write a word -- stop when space/tab or NULL
-		while (av[1][i] && av[1][i] != ' ' && av[1][i] != '\t')
+		while (av[1][i] > ' ');
 		{
 			write(1, &av[1][i], 1);
 			i++;
