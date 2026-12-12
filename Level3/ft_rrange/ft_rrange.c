@@ -2,7 +2,7 @@
 
 int	*ft_rrange(int start, int end)
 {
-	int i;
+	int i;		// range[i]
 	int len;
 	int *range;
 
@@ -12,7 +12,7 @@ int	*ft_rrange(int start, int end)
 	i = 0;
 	while (i < len)
 	{
-		if (start < end)
+		if (end > start)
 			range[i] = end - i;
 		else
 			range[i] = end + i;

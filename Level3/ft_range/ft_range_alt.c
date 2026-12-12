@@ -10,7 +10,7 @@ int absolute(int n)
 
 int	*ft_range(int start, int end)
 {
-	int i;
+	int i;		// range[i]
 	int len;
 	int *range;
 
@@ -20,7 +20,7 @@ int	*ft_range(int start, int end)
 	i = 0;
 	while (i < len)
 	{
-		if (start < end)
+		if (end > start)
 			range[i] = start + i;
 		else
 			range[i] = start - i;

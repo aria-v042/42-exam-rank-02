@@ -2,7 +2,7 @@
 
 int	*ft_range(int start, int end)
 {
-	int i; // iterate range of numbers
+	int i; // iterate range of numbers -> range[i]
 	int len; // length: how many numbers in the range
 	int *range; // array of integers to return
 
@@ -17,12 +17,12 @@ int	*ft_range(int start, int end)
 	i = 0;
 	while (i < len)
 	{
-		if (start < end)
-		{ // if "start" is smaller than "end"
+		if (end > start) // if "start" is smaller than "end":
+		{
 			range[i] = start + i; // move forwards
 		}
-		else
-		{ // if "end" is smaller than "start"
+		else // else, "end" is smaller than "start":
+		{
 			range[i] = start - i; // move backwards
 		}
 		i++; // go to next position of range[]
