@@ -7,7 +7,7 @@ void	ft_list_foreach(t_list *begin_list, void (*f)(void *))
 	node = begin_list;
 	while (node)
 	{
-		(*f)(node->data);	// apply function to each node's data
+		f(node->data);		// apply function to each node's data
 		node = node->next;	// advance to the next node
 	}
 }
