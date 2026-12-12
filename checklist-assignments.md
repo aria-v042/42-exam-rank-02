@@ -67,7 +67,7 @@ Level 4
 - [ ] flood_fill
 - [x] fprime
 - [x] ft_itoa
-- [ ] ft_list_foreach
+- [x] ft_list_foreach
 - [ ] ft_list_remove_if
 - [x] ft_split
 - [x] rev_wstr
