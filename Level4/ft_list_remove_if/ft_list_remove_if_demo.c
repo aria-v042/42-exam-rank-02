@@ -1,3 +1,14 @@
+/* -----------------
+ * ft_list_remove_if
+ * -----------------
+ * Iterate the list using a pointer to the current node (instead of
+ * using the node directly). For each node, use the given "cmp"
+ * function to compare the referenced node's data with the given
+ * "data_ref". If they match, remove the referenced node by updating
+ * the pointer reference to the next node. If they don't match, move
+ * along in the list by updating the pointer itself to the address of
+ * the node's "next".
+ */
 #include <stdlib.h>
 #include "ft_list.h" // provided by the exam, do NOT submit it!!!
 
