@@ -68,9 +68,9 @@ Level 4
 - [x] fprime
 - [x] ft_itoa
 - [x] ft_list_foreach
-- [ ] ft_list_remove_if
+- [x] ft_list_remove_if
 - [x] ft_split
 - [x] rev_wstr
 - [x] rostring
 - [x] sort_int_tab
-- [ ] sort_list
+- [x] sort_list
