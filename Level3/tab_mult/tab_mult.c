@@ -16,13 +16,17 @@ void putnbr(int n)
 	}
 }
 
-int ft_atoi(char *str)
+int ft_atoi(const char *str)
 {
     int i;
     int sign = 1;
     int result = 0;
 
     i = 0;
+	while (str[i] && str[i] <= ' ')
+	{
+		i++;
+	}
     if (str[i] == '-')
     {
         sign = -1;

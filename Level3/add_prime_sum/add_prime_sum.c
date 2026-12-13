@@ -23,16 +23,20 @@ int ft_atoi(const char *str)
     int result = 0;
 
     i = 0;
-    if(str[i] == '-')
+	while (str[i] && str[i] <= ' ')
+	{
+		i++;
+	}
+    if (str[i] == '-')
     {
         sign = -1;
         i++;
     }
-    else if(str[i] == '+')
+    else if (str[i] == '+')
     {
         i++;
     }
-    while(str[i] >= '0' && str[i] <= '9')
+    while (str[i] >= '0' && str[i] <= '9')
     {
         result = (result * 10) + (str[i] - '0');
         i++;

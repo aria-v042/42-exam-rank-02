@@ -4,6 +4,13 @@ int ft_atoi(const char *str)
 	int sign = 1; // 1 positive, -1 negative
 	int result = 0; // Store the converted string
 
+	// Skip white spaces
+	while (str[i] && str[i] <= ' ')
+	{
+		i++;
+	}
+
+	// Get number's sign
 	if(str[i] == '-') // if 1st char is '-', set "sign" to -1 and skip
 	{
 		sign = -1;
@@ -13,6 +20,7 @@ int ft_atoi(const char *str)
 	{
 		i++;
 	}
+
 	// Iterate while str[i] is a number character (between '0' and '9')
 	while(str[i] >= '0' && str[i] <= '9')
 	{
@@ -24,6 +32,7 @@ int ft_atoi(const char *str)
 	}
 	return (result * sign);
 }
+
 // ... '0' '1' '2' '3' '4' '5' '6' '7' '8' '9' ...
 // ... 48  49  50  51  52  53  54  55  56  57  ...
 //      0-->1-->2-->3-->4-->5-->6-->7-->8-->9
