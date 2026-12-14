@@ -22,7 +22,7 @@ int	ft_atoi_base(const char *str, int str_base)
 		else
 			break;
 
-		if (digit >= str_base)
+		if (digit > str_base - 1)
 			break;
 
 		result = (result * str_base) + digit;

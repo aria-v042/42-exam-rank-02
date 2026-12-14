@@ -27,7 +27,7 @@ int ft_atoi_base(const char *str, int str_base)
 		else // If the character is not valid
 			break; // Exit the while loop
 
-		if (digit >= str_base) // If the digit is too big to fit in the given base
+		if (digit > str_base - 1) // If the digit is too big to fit in the given base
 			break; // Exit the while loop
 
 		result = (result * str_base) + digit;
