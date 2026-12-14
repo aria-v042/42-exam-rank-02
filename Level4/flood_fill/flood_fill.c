@@ -6,28 +6,37 @@ typedef struct s_point
 
 void	flood_fill(char **tab, t_point size, t_point begin)
 {
-	char zone = tab[begin.y][begin.x]; // zone char from starting pos
-	t_point pos = begin;
+	char zone;		// zone character, e.g. '1'
+	t_point pos;
 	t_point next;
 
-	tab[pos.y][pos.x] = 'F';	// flood current position
+	zone = tab[begin.y][begin.x];
+	pos = begin;
 
-	next = (t_point){pos.x + 1, pos.y}; // right
+	tab[pos.y][pos.x] = 'F';	// flood fill
+
+	next = pos;				// left
+	next.x = pos.x - 1;
 	if (next.x >= 0 && next.x < size.x && tab[next.y][next.x] == zone)
 		flood_fill(tab, size, next);
 
-	next = (t_point){pos.x, pos.y - 1}; // down
-	if (next.y >= 0 && next.y < size.y && tab[next.y][next.x] == zone)
-		flood_fill(tab, size, next);
-
-	next = (t_point){pos.x - 1, pos.y}; // left
+	next = pos;				// right
+	next.x = pos.x + 1;
 	if (next.x >= 0 && next.x < size.x && tab[next.y][next.x] == zone)
 		flood_fill(tab, size, next);
 
-	next = (t_point){pos.x, pos.y + 1}; // up
+	next = pos;				// up
+	next.y = pos.y - 1;
 	if (next.y >= 0 && next.y < size.y && tab[next.y][next.x] == zone)
 		flood_fill(tab, size, next);
+
+	next = pos;				// down
+	next.y = pos.y + 1;
+	if (next.y >= 0 && next.y < size.y && tab[next.y][next.x] == zone)
+		flood_fill(tab, size, next);
+
 }
+
 /*
 // TEST:
 #include <stdlib.h>
@@ -53,7 +62,7 @@ int	main(void)
 {
 	t_point size = {8, 5};
 	char *zone[] = {
-		"11101111",
+		"111X1111",
 		"10001001",
 		"10010001",
 		"10110001",
