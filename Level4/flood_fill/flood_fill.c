@@ -6,33 +6,25 @@ typedef struct s_point
 
 void	flood_fill(char **tab, t_point size, t_point begin)
 {
-	char zone;		// zone character representing a valid path
-	t_point pos;	// current position
-	t_point next;	// next possible position in each direction
+	char zone = tab[begin.y][begin.x]; // zone char from starting pos
+	t_point pos = begin;
+	t_point next;
 
-	zone = tab[begin.y][begin.x]; // get zone char from starting pos
-	pos = begin;
+	tab[pos.y][pos.x] = 'F';	// flood current position
 
-	// flood current position
-	tab[pos.y][pos.x] = 'F';
-
-	// seek path to the right
-	next = (t_point){pos.x + 1, pos.y};
+	next = (t_point){pos.x + 1, pos.y}; // right
 	if (next.x >= 0 && next.x < size.x && tab[next.y][next.x] == zone)
 		flood_fill(tab, size, next);
 
-	// seek path down
-	next = (t_point){pos.x, pos.y - 1};
+	next = (t_point){pos.x, pos.y - 1}; // down
 	if (next.y >= 0 && next.y < size.y && tab[next.y][next.x] == zone)
 		flood_fill(tab, size, next);
 
-	// seek path to the left
-	next = (t_point){pos.x - 1, pos.y};
+	next = (t_point){pos.x - 1, pos.y}; // left
 	if (next.x >= 0 && next.x < size.x && tab[next.y][next.x] == zone)
 		flood_fill(tab, size, next);
 
-	// seek path up
-	next = (t_point){pos.x, pos.y + 1};
+	next = (t_point){pos.x, pos.y + 1}; // up
 	if (next.y >= 0 && next.y < size.y && tab[next.y][next.x] == zone)
 		flood_fill(tab, size, next);
 }
