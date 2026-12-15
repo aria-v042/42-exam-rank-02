@@ -3,6 +3,9 @@
 **Compile:** `cc -Wall -Wextra -Werror <name.c> -o name` 
 **Test:** `./name [arguments...]`
 
+> [!IMPORTANT]
+> This README is *low-priority **work in progress***. Remaining content is otherwise up-to-date. Subjects and proposed solutions for each exercise are available at the corresponding `Level*` folder.
+
 ---
 ## Level 0
 
