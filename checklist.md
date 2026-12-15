@@ -1,31 +1,31 @@
 
 Level 1
 
-- [ ] aff_a
-- [ ] aff_first_param
-- [ ] aff_last_param
-- [ ] aff_z
-- [ ] first_word
-- [ ] fizzbuzz
-- [ ] ft_putstr
-- [ ] ft_strcpy
-- [ ] ft_strlen
-- [ ] ft_swap
+- [x] aff_a
+- [x] aff_first_param
+- [x] aff_last_param
+- [x] aff_z
+- [x] first_word
+- [x] fizzbuzz
+- [x] ft_putstr
+- [x] ft_strcpy
+- [x] ft_strlen
+- [x] ft_swap
 - [x] maff_alpha
 - [x] maff_revalpha
-- [ ] repeat_alpha
-- [ ] rev_print
-- [ ] rot_13
-- [ ] rotone
+- [x] repeat_alpha
+- [x] rev_print
+- [x] rot_13
+- [x] rotone
 - [x] search_and_replace
-- [ ] ulstr
+- [x] ulstr
 
 Level 2
 
 - [ ] alpha_mirror
 - [ ] camel_to_snake
 - [ ] do_op
-- [x] ft_atoi
+- [ ] ft_atoi
 - [ ] ft_strchr
 - [ ] ft_strcmp
 - [ ] ft_strcspn
@@ -36,41 +36,41 @@ Level 2
 - [ ] inter
 - [ ] is_power_of_2
 - [ ] last_word
-- [x] max
+- [ ] max
 - [ ] print_bits
 - [ ] reverse_bits
 - [ ] snake_to_camel
 - [ ] swap_bits
-- [x] union
-- [x] wdmatch
+- [ ] union
+- [ ] wdmatch
 
 Level 3
 
-- [x] add_prime_sum
-- [x] epur_str
-- [x] expand_str
-- [x] ft_atoi_base
-- [x] ft_list_size
-- [x] ft_range
-- [x] ft_rrange
-- [x] hidenp
-- [x] lcm
-- [x] paramsum
-- [x] pgcd
-- [x] print_hex
-- [x] rstr_capitalizer
-- [x] str_capitalizer
-- [x] tab_mult
+- [ ] add_prime_sum
+- [ ] epur_str
+- [ ] expand_str
+- [ ] ft_atoi_base
+- [ ] ft_list_size
+- [ ] ft_range
+- [ ] ft_rrange
+- [ ] hidenp
+- [ ] lcm
+- [ ] paramsum
+- [ ] pgcd
+- [ ] print_hex
+- [ ] rstr_capitalizer
+- [ ] str_capitalizer
+- [ ] tab_mult
 
 Level 4
 
-- [x] flood_fill
-- [x] fprime
-- [x] ft_itoa
-- [x] ft_list_foreach
-- [x] ft_list_remove_if
-- [x] ft_split
-- [x] rev_wstr
-- [x] rostring
-- [x] sort_int_tab
-- [x] sort_list
+- [ ] flood_fill
+- [ ] fprime
+- [ ] ft_itoa
+- [ ] ft_list_foreach
+- [ ] ft_list_remove_if
+- [ ] ft_split
+- [ ] rev_wstr
+- [ ] rostring
+- [ ] sort_int_tab
+- [ ] sort_list
