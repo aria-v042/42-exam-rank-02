@@ -1,7 +1,15 @@
 /* ----------
  * flood_fill
- * ---------- */
-typedef struct s_point
+ * ----------
+ * Depth-first search using recursion. For each function call, get the
+ * zone character from the array at the current `begin` position before
+ * "flooding" (filling with 'F'). Each time, go deeper into the zone by
+ * recursively entering the next valid position for each direction.
+ * Recursion ends when all of the traveled positions have exhausted
+ * all paths for all directions.
+ */
+
+typedef struct s_point // struct given in the subject
 {
 	int	x;
 	int y;
@@ -10,36 +18,36 @@ typedef struct s_point
 void	flood_fill(char **tab, t_point size, t_point begin)
 {
 	char zone;			// zone character, e.g. '1'
-	t_point pos;		// current position
 	t_point next;		// next position to search
 
-	zone = tab[begin.y][begin.x];	// zone is starting char
-	pos = begin;					// start at beginning
+	zone = tab[begin.y][begin.x];	// zone is the current char
+	tab[begin.y][begin.x] = 'F';	// "flood" current position
 
-	tab[pos.y][pos.x] = 'F';	// "flood" current position
-
-	next = pos;				// search left (x-1)
-	next.x = pos.x - 1;
+	// exhaust paths to the LEFT of cur. position recursively, by
+	// calling flood_fill() starting from next position LEFT
+	next = begin;
+	next.x = begin.x - 1;
 	// if next position is within limits and contains a zone character
-	if (next.x >= 0 && next.x < size.x && tab[next.y][next.x] == zone)
-		flood_fill(tab, size, next); // recurse search from next pos.
-
-	next = pos;				// search right (x+1)
-	next.x = pos.x + 1;
 	if (next.x >= 0 && next.x < size.x && tab[next.y][next.x] == zone)
 		flood_fill(tab, size, next);
 
-	next = pos;				// search up (y-1)
-	next.y = pos.y - 1;
+	next = begin;				// exhaust paths RIGHT
+	next.x = begin.x + 1;
+	if (next.x >= 0 && next.x < size.x && tab[next.y][next.x] == zone)
+		flood_fill(tab, size, next);
+
+	next = begin;				// exhaust paths UP
+	next.y = begin.y - 1;
 	if (next.y >= 0 && next.y < size.y && tab[next.y][next.x] == zone)
 		flood_fill(tab, size, next);
 
-	next = pos;				// search down (y+1)
-	next.y = pos.y + 1;
+	next = begin;				// exhaust paths DOWN
+	next.y = begin.y + 1;
 	if (next.y >= 0 && next.y < size.y && tab[next.y][next.x] == zone)
 		flood_fill(tab, size, next);
 
 }
+
 /*
 // TEST:
 #include <stdlib.h>
