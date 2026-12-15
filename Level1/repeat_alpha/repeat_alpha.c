@@ -1,12 +1,9 @@
-/* 
- * repeat_alpha
- */
 #include <unistd.h>
 
 int main(int ac, char **av)
 {
-	int i;
-	int letter_position;
+	int i;		// av[1][i]
+	int repeat;	// alphabet position or 1
 
 	if (ac != 2)
 	{
@@ -18,22 +15,16 @@ int main(int ac, char **av)
 	while (av[1][i])
 	{
 		if (av[1][i] >= 'A' && av[1][i] <= 'Z')
-		{
-			letter_position = av[1][i] - 'A' + 1;
-		}
+			repeat = av[1][i] - 'A' + 1;
 		else if (av[1][i] >= 'a' && av[1][i] <= 'z')
-		{
-			letter_position = av[1][i] - 'a' + 1;
-		}
+			repeat = av[1][i] - 'a' + 1;
 		else
-		{
-			letter_position = 1;
-		}
+			repeat = 1;		// if not a letter
 
-		while (letter_position > 0)
+		while (repeat > 0)
 		{
 			write(1, &av[1][i], 1);
-			letter_position--;
+			repeat--;
 		}
 		i++;
 	}

@@ -5,18 +5,18 @@ Level 1
 - [x] aff_first_param
 - [x] aff_last_param
 - [x] aff_z
-- [ ] first_word
-- [ ] fizzbuzz
-- [ ] ft_putstr
-- [ ] ft_strcpy
-- [ ] ft_strlen
-- [ ] ft_swap
-- [ ] maff_alpha
-- [ ] maff_revalpha
-- [ ] repeat_alpha
-- [ ] rev_print
-- [ ] rot_13
-- [ ] rotone
+- [x] first_word
+- [x] fizzbuzz
+- [x] ft_putstr
+- [x] ft_strcpy
+- [x] ft_strlen
+- [x] ft_swap
+- [x] maff_alpha
+- [x] maff_revalpha
+- [x] repeat_alpha
+- [x] rev_print
+- [x] rot_13
+- [ ] rotone #todo #wip
 - [ ] search_and_replace
 - [ ] ulstr
 
