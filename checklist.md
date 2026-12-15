@@ -25,7 +25,7 @@ Level 2
 - [x] alpha_mirror
 - [x] camel_to_snake
 - [x] do_op
-- [ ] ft_atoi
+- [x] ft_atoi
 - [ ] ft_strchr
 - [ ] ft_strcmp
 - [ ] ft_strcspn
