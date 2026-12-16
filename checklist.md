@@ -26,7 +26,7 @@ Level 2
 - [x] camel_to_snake
 - [x] do_op
 - [x] ft_atoi
-- [ ] ft_strchr
+- [x] ft_strchr
 - [ ] ft_strcmp
 - [ ] ft_strcspn
 - [ ] ft_strdup
