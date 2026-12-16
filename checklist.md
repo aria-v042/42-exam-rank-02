@@ -31,7 +31,7 @@ Level 2
 - [x] ft_strcspn
 - [x] ft_strdup
 - [x] ft_strpbrk
-- [ ] ft_strrev
+- [x] ft_strrev
 - [x] ft_strspn
 - [ ] inter
 - [ ] is_power_of_2
