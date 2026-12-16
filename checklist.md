@@ -27,7 +27,7 @@ Level 2
 - [x] do_op
 - [x] ft_atoi
 - [x] ft_strchr
-- [ ] ft_strcmp
+- [x] ft_strcmp
 - [ ] ft_strcspn
 - [ ] ft_strdup
 - [ ] ft_strpbrk
