@@ -1,18 +1,20 @@
 /* ----------------
  * rstr_capitalizer
  * ----------------
- * Iterate through arguments. For each argument, iterate through its
- * characters. If next char is part of a word, then current char is NOT
- * last char of the word, otherwise it is. If last char, capitalize,
- * else convert to lowercase. Write character. Newline after each argument.
+ * If no arguments, write newline and exit. Iterate through all
+ * arguments. Iterate through the characters of each argument. For each
+ * char, check if the char in the next position belongs to a word. If
+ * yes, then the current char is NOT the last char of a word: convert
+ * uppercase letters to lowercase. Else, this IS the last char of a
+ * word: capitalize! Write each character. After each argument, write
+ * newline.
  */
 #include <unistd.h>
 
 int main(int ac, char **av)
 {
-	int i;			// av[i] -> iterate list of args
-	int j;			// av[i][j] -> iterate chars in each arg
-	int is_last;	// flag if char is last char of a word: 1(YES) 0(NO)
+	int i; // av[i] -> iterate arguments
+	int j; // av[i][j] -> iterate characters of each arg
 
 	if (ac == 1) // if no args (except program name)
 	{
@@ -20,38 +22,34 @@ int main(int ac, char **av)
 		return (0);
 	}
 
+	// Iterate through all arguments:
 	i = 1; // start in arg 1 (after program name)
 	while (av[i])
 	{
-		j = 0; // always reset position to 0 for each arg
+		// For each argument, iterate through its characters:
+		j = 0; // for each arg, start from 0
 		while (av[i][j])
-		{
-			// if char in the next position (j+1) is a word character
-			if (av[i][j + 1] > ' ');
+		{										
+			// if char in next position belongs to a word
+			// -> we're NOT at the last char of a word
+			if (av[i][j + 1] > ' ')
 			{
-				is_last = 0; // this is NOT the last char of the word
-			}
-			else
-			{
-				is_last = 1; // else, this IS the last char of the word
-			}
-
-			if (is_last)
-			{ // if last char of the word:
-				if (av[i][j] >= 'a' && av[i][j] <= 'z')
-					av[i][j] -= 32; // capitalize
-			}
-			else
-			{ // if not last char:
+				// NOT LAST: convert uppercase letter to lowercase
 				if (av[i][j] >= 'A' & av[i][j] <= 'Z')
-					av[i][j] += 32; // convert to lowercase
+					av[i][j] += 32;
+			}
+			else
+			{
+				// IS LAST: convert lowercase letter to uppercase
+				if (av[i][j] >= 'a' && av[i][j] <= 'z')
+					av[i][j] -= 32;
 			}
 
-			write (1, &av[i][j], 1); // write each character
-			j++; // move to next character
+			write (1, &av[i][j], 1);	// write each char
+			j++;						// move to next char
 		}
-		write(1, "\n", 1); // always write newline after each arg
-		i++; // move to next arg
+		write(1, "\n", 1);	// write newline after each arg
+		i++;				// move to next arg
 	}
 	return (0);
 }
