@@ -16,6 +16,7 @@ Level 1
 - [x] repeat_alpha
 - [x] rev_print
 - [x] rot_13
+<<<<<<< HEAD
 - [ ] rotone #todo #wip
 - [ ] search_and_replace
 - [ ] ulstr
@@ -28,6 +29,20 @@ Level 2
 - [ ] ft_atoi
 - [ ] ft_strchr
 - [ ] ft_strcmp
+=======
+- [x] rotone
+- [x] search_and_replace
+- [x] ulstr
+
+Level 2
+
+- [x] alpha_mirror
+- [x] camel_to_snake
+- [x] do_op
+- [x] ft_atoi
+- [x] ft_strchr
+- [x] ft_strcmp
+>>>>>>> e91e9689e302848860f557fe73e9514df3541586
 - [ ] ft_strcspn
 - [ ] ft_strdup
 - [ ] ft_strpbrk

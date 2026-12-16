@@ -22,7 +22,7 @@ int main(int ac, char **av)
 				write(1, &av[i][j], 1);
 				j++;
 			}
-			if (av[i][j])
+			if (av[i][j] > ' ')
 			{
 				if (av[i][j] >= 'a' && av[i][j] <= 'z')
 					av[i][j] -= 32;

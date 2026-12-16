@@ -20,21 +20,21 @@ int main(int ac, char **av)
 		j = 0; // always reset position to 0 for each arg
 		while (av[i][j])
 		{
-			// write while spaces/tabs
+			// write while the char is a white space
 			while (av[i][j] && av[i][j] <= ' ')
 			{
 				write(1, &av[i][j], 1);
 				j++;
 			}
-			// if not NULL, we're at the first character of a word
-			if (av[i][j])
+			// if this is a word char, we're at the 1st char of a word
+			if (av[i][j] > ' ')
 			{
 				if (av[i][j] >= 'a' && av[i][j] <= 'z') // if lowercase
 					av[i][j] -= 32; // capitalize
 				write(1, &av[i][j], 1);
 				j++;
 			}
-			// write word characters until NULL or a space/tab
+			// write word characters until NULL or a white space
 			while (av[i][j] > ' ')
 			{
 				if (av[i][j] >= 'A' && av[i][j] <= 'Z') // if uppercase
