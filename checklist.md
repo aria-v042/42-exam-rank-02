@@ -28,11 +28,11 @@ Level 2
 - [x] ft_atoi
 - [x] ft_strchr
 - [x] ft_strcmp
-- [ ] ft_strcspn
-- [ ] ft_strdup
-- [ ] ft_strpbrk
+- [x] ft_strcspn
+- [x] ft_strdup
+- [x] ft_strpbrk
 - [ ] ft_strrev
-- [ ] ft_strspn
+- [x] ft_strspn
 - [ ] inter
 - [ ] is_power_of_2
 - [ ] last_word

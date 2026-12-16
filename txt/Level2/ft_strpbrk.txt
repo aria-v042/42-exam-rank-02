@@ -1,7 +1,7 @@
-char	*ft_strpbrk(const char *s1, const char *s2)
+char *ft_strpbrk(const char *s1, const char *s2)
 {
-	int i; // s1[i]
-	int j; // s2[j]
+	int i;		// s1[i]
+	int j;		// s2[j]
 
 	i = 0;
 	while (s1[i])
@@ -11,7 +11,7 @@ char	*ft_strpbrk(const char *s1, const char *s2)
 		{
 			if (s1[i] == s2[j])
 			{
-				return ((char *) &s1[i]);
+				return ((char *)&s1[i]);
 			}
 			j++;
 		}
@@ -19,3 +19,12 @@ char	*ft_strpbrk(const char *s1, const char *s2)
 	}
 	return (0);
 }
+
+/* TEST //
+#include <stdio.h>
+int main()
+{
+	printf("%s\n", ft_strpbrk("penguin", "gnu"));	// nguin
+	printf("%p\n", ft_strpbrk("penguin", "abcd"));	// (nil)
+}
+// TEST */

@@ -19,3 +19,12 @@ size_t ft_strcspn(const char *s, const char *reject)
 	}
 	return (i);
 }
+
+/* TEST //
+#include <stdio.h>
+int main()
+{
+	printf("%d\n", (int)ft_strcspn("penguin", "gnu"));	// 2
+	printf("%d\n", (int)ft_strcspn("penguin", "abcd"));	// 7
+}
+// TEST */
