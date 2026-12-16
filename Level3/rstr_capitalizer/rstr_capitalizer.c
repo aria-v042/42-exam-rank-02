@@ -19,7 +19,7 @@ int main(int ac, char **av)
 		{
 			if (av[i][j + 1] > ' ')				// next is word?
 			{
-				if (av[i][j] >= 'A' & av[i][j] <= 'Z')	// NOT last
+				if (av[i][j] >= 'A' && av[i][j] <= 'Z')	// NOT last
 					av[i][j] += 32;
 			}
 			else
