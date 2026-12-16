@@ -1,8 +1,9 @@
 #include <unistd.h>
+
 int main(int ac, char **av)
 {
 	int i;
-	int after_first = 0;
+	int after_first;	// 1(YES) 0(NO)
 
 	if (ac != 2)
 	{
@@ -11,13 +12,14 @@ int main(int ac, char **av)
 	}
 
 	i = 0;
+	after_first = 0;
 	while (av[1][i])
 	{
 		while (av[1][i] && av[1][i] <= ' ')
 		{
 			i++;
 		}
-		if (av[1][i] && after_first)
+		if (av[1][i] > ' ' && after_first)
 		{
 			write(1, " ", 1);
 		}
