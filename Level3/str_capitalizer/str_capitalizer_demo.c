@@ -35,7 +35,7 @@ int main(int ac, char **av)
 			if (j - 1 >= 0 && av[i][j - 1] > ' ')
 			{
 				// NOT first: convert uppercase letter to lowercase
-				if (av[i][j] >= 'A' & av[i][j] <= 'Z')
+				if (av[i][j] >= 'A' && av[i][j] <= 'Z')
 					av[i][j] += 32;
 			}
 			else
