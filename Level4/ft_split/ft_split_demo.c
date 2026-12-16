@@ -1,4 +1,4 @@
-/*
+/* --------
  * ft_split
  * --------
  * Allocate memory for 1000 strings (words list). Iterate string: if
@@ -64,8 +64,7 @@ char	**ft_split(char *str)
 // words[2] = "function"
 // words[2][1] = 'u'
 
-/*
-// TEST:
+/* TEST //
 #include <stdio.h>
 int	main(int ac, char **av)
 {
@@ -85,4 +84,4 @@ int	main(int ac, char **av)
 		printf("\n");
 	return (0);
 }
-*/
+// TEST */

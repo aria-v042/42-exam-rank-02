@@ -2,12 +2,11 @@
 
 char **ft_split(char *str)
 {
-	int i; // str[i]
-	int w; // words[w]
-	int iw; // words[w][iw]
-	char **words
+	int i;    // str[i]
+	int w;    // words[w]
+	int iw;   // words[w][iw]
 
-	words = malloc(sizeof(char *) * 1001);
+	char **words words = malloc(sizeof(char *) * 1001);
 
 	i = 0;
 	w = 0;

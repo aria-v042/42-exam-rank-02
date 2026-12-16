@@ -1,64 +1,48 @@
-/*
- * ft_split
- * --------
- * Allocate memory for 1000 strings (words list). Iterate string: if
- * whitespace, skip; else, allocate word with 1000 chars and copy word
- * characters from the string to the words list. Null terminate each
- * word and, at the end, the list itself.
- */
 #include <stdlib.h>
 
 char **ft_split(char *str)
 {
-	int i; // str[i]
-	int w; // words[w]
-	int iw; // words[w][iw]
-	char **words = malloc(sizeof(char *) * 1000); // 1000 words
+	int i;	// str[i]
+	int w;	// words[w]
+	int iw;	// words[w][iw]
+	char **words = malloc(sizeof(char *) * 1001);
 
 	i = 0;
 	w = 0;
 	while (str[i])
 	{
-		if (str[i] <= ' ') // skip whitespace
+		if (str[i] <= ' ')
 		{
 			i++;
 		}
 		else
 		{
-			words[w] = malloc(1000); // 1000 chars
+			words[w] = malloc(1001);
 			iw = 0;
-			while (str[i] > ' ') // while word char
+			while (str[i] > ' ')
 			{
-				words[w][iw] = str[i]; // copy into words list
+				words[w][iw] = str[i];
 				i++;
 				iw++;
 			}
-			words[w][iw] = '\0'; // NULL at word end
+			words[w][iw] = '\0';
 			w++;
 		}
 	}
-	words[w] = NULL; // NULL at list end
+	words[w] = NULL;
 	return (words);
 }
-/*
-// TEST:
+
+/* TEST //
 #include <stdio.h>
-int	main(int ac, char **av)
+int	main()
 {
-	if (ac == 2)
+	char **split = ft_split("This string has	many words ! ");
+	int w = 0;
+	while (split[w])
 	{
-		char **split = ft_split(av[1]);
-		int w = 0;
-		while (split[w])
-		{
-			printf("split[%d] = \"%s\"\n", w, split[w]);
-			free(split[w]);
-			w++;
-		}
-		free(split);
+		printf("%s\n", split[w]);
+		w++;
 	}
-	else
-		printf("\n");
-	return (0);
 }
-*/
+// TEST */
