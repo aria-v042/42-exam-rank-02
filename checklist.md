@@ -41,7 +41,7 @@ Level 2
 - [ ] reverse_bits
 - [ ] snake_to_camel
 - [ ] swap_bits
-- [ ] union
+- [x] union
 - [ ] wdmatch
 
 Level 3
