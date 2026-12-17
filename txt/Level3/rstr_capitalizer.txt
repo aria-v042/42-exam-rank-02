@@ -1,13 +1,9 @@
-/*
- * rstr_capitalizer
- */
 #include <unistd.h>
+
 int main(int ac, char **av)
 {
-	int i; // av[i]
-	int j; // av[i][j]
-	char next; // char in av[i][j + 1]
-	int is_last; // flag if is last char of word
+	int i;			// av[i]
+	int j;			// av[i][j]
 
 	if (ac == 1)
 	{
@@ -15,27 +11,21 @@ int main(int ac, char **av)
 		return (0);
 	}
 
-	i = 1;
+	i = 1;			// start in arg 1
 	while (av[i])
 	{
 		j = 0;
-		while (av[i][j])
+		while (av[i][j])        // next is word?
 		{
-			next = av[i][j + 1];
-			if (next && next != ' ' && next != '\t')
-				is_last = 0;
-			else
-				is_last = 1;
-
-			if (is_last)
+			if (av[i][j + 1] > ' ')    // NOT LAST
+			{
+				if (av[i][j] >= 'A' && av[i][j] <= 'Z')
+					av[i][j] += 32;
+			}
+			else        // IS LAST
 			{
 				if (av[i][j] >= 'a' && av[i][j] <= 'z')
 					av[i][j] -= 32;
-			}
-			else
-			{
-				if (av[i][j] >= 'A' & av[i][j] <= 'Z')
-					av[i][j] += 32;
 			}
 
 			write (1, &av[i][j], 1);
