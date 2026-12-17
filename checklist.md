@@ -33,7 +33,7 @@ Level 2
 - [x] ft_strpbrk
 - [x] ft_strrev
 - [x] ft_strspn
-- [ ] inter
+- [x] inter
 - [ ] is_power_of_2
 - [ ] last_word
 - [ ] max
