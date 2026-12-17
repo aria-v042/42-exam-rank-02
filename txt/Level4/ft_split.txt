@@ -35,3 +35,17 @@ char **ft_split(char *str)
 	words[w] = NULL;
 	return (words);
 }
+
+/* TEST //
+#include <stdio.h>
+int	main()
+{
+	char **words = ft_split("This string has	many words ! ");
+	int w = 0;
+	while (words[w])
+	{
+		printf("%s\n", words[w]);
+		w++;
+	}
+}
+// TEST *

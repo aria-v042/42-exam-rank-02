@@ -37,11 +37,11 @@ char **ft_split(char *str)
 #include <stdio.h>
 int	main()
 {
-	char **split = ft_split("This string has	many words ! ");
+	char **words = ft_split("This string has	many words ! ");
 	int w = 0;
-	while (split[w])
+	while (words[w])
 	{
-		printf("%s\n", split[w]);
+		printf("%s\n", words[w]);
 		w++;
 	}
 }
