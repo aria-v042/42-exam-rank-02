@@ -11,24 +11,18 @@ int main(int ac, char **av)
 	}
 	
 	i = 0;
-	while (av[1][i]) // 1: move to end of the string
-	{
+	while (av[1][i])			// 1: move to end of the string
 		i++;
-	}
-	i--; // jump back into string
+	i--;				// jump back into string
 
-	while (i >= 0 && av[1][i] <= ' ') // 2: reach end of word
-	{
+	while (i >= 0 && av[1][i] <= ' ')	// 2: reach end of word
 		i--;
-	}
 
-	while (i >= 0 && av[1][i] > ' ') // 3: reach the other side
-	{
+	while (i >= 0 && av[1][i] > ' ')	// 3: reach other side of word
 		i--;
-	}
-	i++; // jump back into word
+	i++;				// jump back into word
 
-	while (av[1][i] > ' ') // 4: write word
+	while (av[1][i] > ' ')				// 4: write word
 	{
 		write(1, &av[1][i], 1)
 		i++;

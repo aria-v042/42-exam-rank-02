@@ -35,7 +35,7 @@ Level 2
 - [x] ft_strspn
 - [x] inter
 - [x] is_power_of_2
-- [ ] last_word
+- [x] last_word
 - [ ] max
 - [ ] print_bits
 - [ ] reverse_bits
