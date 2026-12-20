@@ -8,49 +8,30 @@
  */
 #include <stdlib.h>
 
-int ft_numlen(long n)
-{
-	int len;
-
-	if (n > 0)
-		len = 0;
-	else
-		len = 1;
-
-	while (n)
-	{
-		len++;
-		n = n / 10;
-	}
-	return (len);
-}
-
 char *ft_itoa(int nbr)
 {
 	long n = nbr;
+	int len = (n <= 0) ? 1 : 0;
 
-	int i = ft_numlen(n);
-	char *str = malloc(i + 1);
+	for (long digits = n; digits; digits / 10)
+		len++;
 
-	str[i] = '\0';
-	i--;
+	char *str = malloc(len + 1);
 
-	if (n == 0) 
-	{
-		str[i] = '0';
-		return (str);
-	}
+	str[len] = '\0';
+	len--;
 	if (n < 0)
 	{
 		str[0] = '-';
 		n = -n;
 	}
-	while (n)
-	{   
-		str[i] = '0' + (n % 10);
+	do
+	{
+		str[len] = '0' + (n % 10);
 		n = n / 10;
-		i--;
-	}
+		len--;
+	} while (n)
+
 	return (str);
 }
 /*
