@@ -6,7 +6,7 @@ typedef struct s_point
 
 void	flood_fill(char **tab, t_point size, t_point begin)
 {
-    char zone;      // zone character, e.g. '1'
+    char zone;      // valid zone character
     t_point next;   // next position
 
     zone = tab[begin.y][begin.x];
