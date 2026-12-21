@@ -1,11 +1,3 @@
-/*
- * ft_itoa
- * -------
- * Copy number to "long" type variable. Count number's digits
- * (including sign). Allocate memory for digits + '\0'. Including '\0',
- * fill string from the end using n%10 and n/10. Handle 0 specially.
- * If negative, place '-' at the beginning and convert to positive.
- */
 #include <stdlib.h>
 
 int count_digits(long n)
@@ -28,28 +20,31 @@ int count_digits(long n)
 char *ft_itoa(int nbr)
 {
 	long n = nbr;
-	int len = count_digits(n);
+	int i = count_digits(n);
+	char *str = malloc(i + 1);
 
-	char *str = malloc(len + 1);
-	str[len] = '\0';
-	len--;
-
+	str[i] = '\0';
+	i--;
+	if (n == 0)
+	{
+		str[i] = '0';
+		return (str);
+	}
 	if (n < 0)
 	{
 		str[0] = '-';
 		n = -n;
 	}
-	do
+	while (n)
 	{   
-		str[len] = '0' + (n % 10);
+		str[i] = '0' + (n % 10);
 		n = n / 10;
-		len--;
-	} while (n)
-
+		i--;
+	}
 	return (str);
 }
-/*
-// TEST:
+
+/* TEST //
 #include <stdio.h>
 int main(int ac, char **av)
 {
@@ -71,4 +66,4 @@ int main(int ac, char **av)
 	}
 	return (0);
 }
-*/
+// TEST */
