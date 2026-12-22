@@ -2,8 +2,8 @@
 
 int main(int ac, char **av)
 {
-	int i;      // av[1][i]
-	int repeat; // num of times to write (1 + dist)
+	int i;
+	int repeat; // how many times we need to write
 
 	if (ac != 2)
 	{
@@ -13,8 +13,8 @@ int main(int ac, char **av)
 
 	i = 0;
 	while (av[1][i])
-	{	             // repeat starts as 1,
-		repeat = 1;  // then ADD distance from A
+	{
+		repeat = 1;   // start as 1
 		if (av[1][i] >= 'A' && av[1][i] <= 'Z')
 			repeat += av[1][i] - 'A';
 		else if (av[1][i] >= 'a' && av[1][i] <= 'z')

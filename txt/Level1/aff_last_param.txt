@@ -2,8 +2,7 @@
 
 int main(int ac, char **av)
 {
-	int i;			// last[i]
-	int last;		// av[ac - 1]
+	int i;    // av[ac - 1][i]
 
 	if (ac < 2)
 	{
@@ -11,12 +10,11 @@ int main(int ac, char **av)
 		return (0);
 	}
 
-	last = av[ac - 1];
 
 	i = 0;
-	while (last[i])
+	while (av[ac - 1][i])
 	{
-		write(1, &last[i], 1);
+		write(1, &av[ac - 1][i], 1);
 		i++;
 	}
 	write(1, "\n", 1);

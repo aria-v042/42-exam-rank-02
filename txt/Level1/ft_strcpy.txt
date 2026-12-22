@@ -2,7 +2,7 @@
 
 char *ft_strcpy(char *s1, char *s2)
 {
-	int i;		// s1=dest, s2=src
+	int i;    // s1=dest, s2=src
 
 	i = 0;
 	while (s2[i])
@@ -13,18 +13,3 @@ char *ft_strcpy(char *s1, char *s2)
 	s1[i] = '\0';
 	return (s1);
 }
-
-/* TEST //
-#include <stdio.h>
-#include <stdlib.h>
-
-int	main()
-{
-	char* src = "copy me";
-	char* cpy = malloc(7 + 1);
-
-	ft_strcpy(cpy, src);
-	printf("src: %s\n", src);
-	printf("cpy: %s\n", cpy);
-}
-// TEST */
