@@ -2,8 +2,8 @@
 
 int main(int ac, char **av)
 {
-    int i;    // av[i]
-    int j;    // av[i][j]
+    int i;
+    int j;
 
     if (ac == 1)
     {
@@ -11,20 +11,20 @@ int main(int ac, char **av)
         return (0);
     }
 
-    i = 1;			// start in arg 1
+    i = 1;
     while (av[i])
     {
         j = 0;
         while (av[i][j])
         {										
-            if (j - 1 >= 0 && av[i][j - 1] > ' ') // prev inside and is word?
+            if (j - 1 >= 0 && av[i][j - 1] > ' ')
             {
-                if (av[i][j] >= 'A' && av[i][j] <= 'Z')	// NOT first
+                if (av[i][j] >= 'A' && av[i][j] <= 'Z')
                     av[i][j] += 32;
             }
             else
             {
-                if (av[i][j] >= 'a' && av[i][j] <= 'z')	// IS first
+                if (av[i][j] >= 'a' && av[i][j] <= 'z')
                     av[i][j] -= 32;
             }
 
@@ -35,4 +35,4 @@ int main(int ac, char **av)
         i++;
     }
     return (0);
-
+}

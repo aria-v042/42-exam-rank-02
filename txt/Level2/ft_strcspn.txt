@@ -1,7 +1,9 @@
+#include <string.h>
+
 size_t ft_strcspn(const char *s, const char *reject)
 {
-	size_t i;	// s[i]
-	size_t j;	// reject[j]
+	size_t i;
+	size_t j;
 
 	i = 0;
 	while (s[i])
@@ -24,7 +26,7 @@ size_t ft_strcspn(const char *s, const char *reject)
 #include <stdio.h>
 int main()
 {
-	printf("%d\n", (int)ft_strcspn("penguin", "gnu"));	// 2
-	printf("%d\n", (int)ft_strcspn("penguin", "abcd"));	// 7
+	printf("%d\n", (int)ft_strcspn("testing", "nope"));	// 1
+	printf("%d\n", (int)ft_strcspn("testing", "ok"));	// 7
 }
 // TEST */

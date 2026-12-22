@@ -2,10 +2,10 @@
 
 char *ft_strdup(char *src)
 {
-	int i; // src[i], dest[i]
+	int i;
 	char *dest;
-	
-	dest = malloc(sizeof(char) * 1001);
+
+	dest = malloc(1001);
 
 	i = 0;
 	while(src[i])
@@ -16,3 +16,11 @@ char *ft_strdup(char *src)
 	dest[i] = '\0';
 	return(dest);
 }
+
+/* TEST //
+#include <stdio.h>
+int main()
+{
+	printf("%s\n", ft_strdup("test"));
+}
+// TEST */

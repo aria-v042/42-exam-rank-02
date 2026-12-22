@@ -2,10 +2,10 @@
 
 int	main(int ac, char **av)
 {
-	int	i;                // av[1][i]
-	int j;                // av[2][j]
-	int	ascii[256] = {0};  // ascii table
-	int pos = 0;           // ascii position
+	int	i;
+	int j;
+	int	ascii[256] = {0};
+	int pos = 0;
 
 	if (ac != 3)
 	{
@@ -16,16 +16,16 @@ int	main(int ac, char **av)
 	i = 0;
 	while (av[1][i])
 	{
-		pos = (int)av[1][i];    // get ascii as int
-		if (ascii[pos] == 0)    // 0 -> not written
+		pos = (int)av[1][i];
+		if (ascii[pos] == 0)
 		{
 			write(1, &av[1][i], 1);
-			ascii[pos] = 1;        // set as written
+			ascii[pos] = 1;
 		}
 		i++;
 	}
 	j = 0;
-	while (av[2][j])       // repeat for 2nd string
+	while (av[2][j])
 	{
 		pos = (int)av[2][j];
 		if (ascii[pos] == 0)

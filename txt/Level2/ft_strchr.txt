@@ -26,8 +26,6 @@ int main()
 
 	res = ft_strchr("penguin", 'n');
 	printf("%s\n", res);
-	res = ft_strchr("penguin", 'c');
-	printf("%s\n", res);
 	res = ft_strchr("penguin", '\0');
 	printf("%s\n", res);
 }

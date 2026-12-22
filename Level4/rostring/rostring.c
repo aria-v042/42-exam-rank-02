@@ -1,11 +1,3 @@
-/*
- * rostring
- * --------
- * Use ft_split() to split the 1st argument's words into a **words list.
- * Skip the first word and start printing from the second word,
- * printing a space after each word. Print the first word at the end,
- * then a newline. If less than 1 param, write newline.
- */
 #include <unistd.h>
 #include <stdlib.h>
 

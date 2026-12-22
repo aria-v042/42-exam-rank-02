@@ -2,8 +2,8 @@
 
 int	main(int ac, char **av)
 {
-	int	i; // av[1][i]
-	int	j; // av[2][j]
+	int	i;
+	int	j;
 
 	if (ac != 3)
 	{

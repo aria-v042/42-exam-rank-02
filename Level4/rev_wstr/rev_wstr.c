@@ -1,11 +1,3 @@
-/*
- * rev_wstr
- * --------
- * Use ft_split() to split the 1st argument's words into a **words list.
- * Move to the end of the list. Print words from the last word down to
- * the first, with a space after each except for the first word, as its
- * being printed at the end. If not 1 param, write newline.
- */
 #include <unistd.h>
 #include <stdlib.h>
 

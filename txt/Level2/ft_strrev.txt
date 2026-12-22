@@ -1,7 +1,7 @@
 char *ft_strrev(char *str)
 {
-	int i;		// str[i] (from start)
-	int j;		// str[j] (from end)
+	int i;
+	int j;
 	char tmp;
 
 	j = 0;
@@ -28,8 +28,7 @@ char *ft_strrev(char *str)
 #include <stdio.h>
 int main()
 {
-	char str[] = "testing...";
-	printf("%s\n", str);
+	char str[] = "testing";
 	printf("%s\n", ft_strrev(str));
 }
 // TEST */

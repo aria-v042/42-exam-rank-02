@@ -1,13 +1,3 @@
-/*
- * fprime
- * ------
- * Get number from arg using atoi(). If n is 1, print directly.
- * Start trying factors from 2 (the first prime number). If value is
- * factor of n (divides it), print it and reduce n by dividing it by
- * the factor. Print a '*' unless this is the last factor. If value is
- * not a factor, try the next value. Stop when the value of factor has
- * passed beyond n. If number of params is not 1, display newline.
- */
 #include <stdio.h>
 #include <stdlib.h>
 
