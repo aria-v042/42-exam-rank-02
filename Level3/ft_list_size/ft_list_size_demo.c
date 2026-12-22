@@ -4,11 +4,7 @@
  * Same logic as ft_strlen, but with a linked list.
  *
  */
-typedef struct s_list // struct given in subject
-{
-	struct s_list	*next; // next list node, NULL if last node
-	void			*data; // content of each node
-}	t_list;
+#include "ft_list.h"
 
 int	ft_list_size(t_list *begin_list)
 {
